@@ -917,10 +917,10 @@
     "market_type": "CROSS",
     "symbol_raw": "1INCH-USD",
     "leverage_max": 5,
-    "price_usd": 0.0529127473,
+    "price_usd": 0.0513079189,
     "volume_24h_usd": 0.0,
-    "open_interest_base": 161150.0,
-    "open_interest_usd": 8526.889227395,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -939,10 +939,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AAVE-USD",
     "leverage_max": 10,
-    "price_usd": 93.09604632,
-    "volume_24h_usd": 136.985,
-    "open_interest_base": 534.6,
-    "open_interest_usd": 49769.146362672,
+    "price_usd": 89.65,
+    "volume_24h_usd": 72.126,
+    "open_interest_base": 535.4,
+    "open_interest_usd": 47998.61,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -961,10 +961,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ADA-USD",
     "leverage_max": 10,
-    "price_usd": 0.1414602292,
-    "volume_24h_usd": 7196.683,
-    "open_interest_base": 715900.0,
-    "open_interest_usd": 101271.37808428,
+    "price_usd": 0.1393188854,
+    "volume_24h_usd": 5520.716,
+    "open_interest_base": 715820.0,
+    "open_interest_usd": 99727.244547028,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1060,10 +1060,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ALGO-USD",
     "leverage_max": 5,
-    "price_usd": 0.0961398197,
-    "volume_24h_usd": 56356.19,
-    "open_interest_base": 1258920.0,
-    "open_interest_usd": 121032.341816724,
+    "price_usd": 0.1038534805,
+    "volume_24h_usd": 12153.203,
+    "open_interest_base": 1280570.0,
+    "open_interest_usd": 132991.651523885,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1137,10 +1137,10 @@
     "market_type": "CROSS",
     "symbol_raw": "APT-USD",
     "leverage_max": 10,
-    "price_usd": 0.3809,
-    "volume_24h_usd": 628.5973,
+    "price_usd": 0.376410666,
+    "volume_24h_usd": 2.2398,
     "open_interest_base": 59236.0,
-    "open_interest_usd": 22562.9924,
+    "open_interest_usd": 22297.062211176,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1159,10 +1159,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ARB-USD",
     "leverage_max": 10,
-    "price_usd": 0.121006016,
-    "volume_24h_usd": 581.82737,
-    "open_interest_base": 253582.0,
-    "open_interest_usd": 30684.947549311997,
+    "price_usd": 0.119946468,
+    "volume_24h_usd": 3310.40912,
+    "open_interest_base": 274263.0,
+    "open_interest_usd": 32896.878153084,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1181,10 +1181,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ASTER-USD",
     "leverage_max": 5,
-    "price_usd": 0.398091802,
-    "volume_24h_usd": 774.21698,
-    "open_interest_base": 35041.0,
-    "open_interest_usd": 13949.534833882,
+    "price_usd": 0.408037401,
+    "volume_24h_usd": 734.19125,
+    "open_interest_base": 34107.0,
+    "open_interest_usd": 13916.931635907,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1214,10 +1214,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ATOM-USD",
     "leverage_max": 10,
-    "price_usd": 1.115282465,
-    "volume_24h_usd": 98.37,
-    "open_interest_base": 25780.0,
-    "open_interest_usd": 28751.9819477,
+    "price_usd": 1.1038,
+    "volume_24h_usd": 15.442,
+    "open_interest_base": 25786.0,
+    "open_interest_usd": 28462.586799999997,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1236,10 +1236,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AVAX-USD",
     "leverage_max": 10,
-    "price_usd": 6.2668498,
-    "volume_24h_usd": 650.3639,
+    "price_usd": 6.1203146,
+    "volume_24h_usd": 105.727,
     "open_interest_base": 4863.4,
-    "open_interest_usd": 30478.19731732,
+    "open_interest_usd": 29765.53802564,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1335,10 +1335,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BCH-USD",
     "leverage_max": 10,
-    "price_usd": 207.7674294,
-    "volume_24h_usd": 6100.872,
-    "open_interest_base": 109.44,
-    "open_interest_usd": 22738.067473536,
+    "price_usd": 202.100411,
+    "volume_24h_usd": 3239.978,
+    "open_interest_base": 109.91,
+    "open_interest_usd": 22212.85617301,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1412,10 +1412,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BNB-USD",
     "leverage_max": 10,
-    "price_usd": 520.566515,
-    "volume_24h_usd": 60674.9556,
-    "open_interest_base": 112.91,
-    "open_interest_usd": 58777.165208649996,
+    "price_usd": 504.3344519,
+    "volume_24h_usd": 49224.4199,
+    "open_interest_base": 109.58,
+    "open_interest_usd": 55264.96923920199,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1445,10 +1445,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BONK-USD",
     "leverage_max": 10,
-    "price_usd": 2.07449467e-06,
-    "volume_24h_usd": 1257.1873,
+    "price_usd": 2.01e-06,
+    "volume_24h_usd": 7.254,
     "open_interest_base": 5704200000.0,
-    "open_interest_usd": 11833.332496614,
+    "open_interest_usd": 11465.442,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1467,10 +1467,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BTC-USD",
     "leverage_max": 50,
-    "price_usd": 52911.99076,
-    "volume_24h_usd": 10854389.9982,
-    "open_interest_base": 171.151,
-    "open_interest_usd": 9055940.13056476,
+    "price_usd": 51644.89453,
+    "volume_24h_usd": 8089043.4974,
+    "open_interest_base": 176.2035,
+    "open_interest_usd": 9100011.173316855,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1544,10 +1544,10 @@
     "market_type": "CROSS",
     "symbol_raw": "COMP-USD",
     "leverage_max": 5,
-    "price_usd": 17.69169329,
-    "volume_24h_usd": 44.025,
-    "open_interest_base": 3011.0,
-    "open_interest_usd": 53269.68849619,
+    "price_usd": 17.43899219,
+    "volume_24h_usd": 0.0,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1588,10 +1588,10 @@
     "market_type": "CROSS",
     "symbol_raw": "CRV-USD",
     "leverage_max": 10,
-    "price_usd": 0.1622742385,
-    "volume_24h_usd": 3441.586,
+    "price_usd": 0.1546604879,
+    "volume_24h_usd": 307.448,
     "open_interest_base": 106060.0,
-    "open_interest_usd": 17210.80573531,
+    "open_interest_usd": 16403.291346674,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1687,10 +1687,10 @@
     "market_type": "CROSS",
     "symbol_raw": "DOGE-USD",
     "leverage_max": 10,
-    "price_usd": 0.0570177552,
-    "volume_24h_usd": 5728.341,
-    "open_interest_base": 3736700.0,
-    "open_interest_usd": 213058.24585584,
+    "price_usd": 0.05571756716,
+    "volume_24h_usd": 8826.804,
+    "open_interest_base": 3739000.0,
+    "open_interest_usd": 208327.98361124,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1698,10 +1698,10 @@
     "market_type": "CROSS",
     "symbol_raw": "DOT-USD",
     "leverage_max": 10,
-    "price_usd": 0.639574741,
-    "volume_24h_usd": 3679.136,
+    "price_usd": 0.6013,
+    "volume_24h_usd": 922.412,
     "open_interest_base": 92084.0,
-    "open_interest_usd": 58894.600450244,
+    "open_interest_usd": 55370.10919999999,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1720,10 +1720,10 @@
     "market_type": "CROSS",
     "symbol_raw": "DYDX-USD",
     "leverage_max": 5,
-    "price_usd": 0.068906436,
+    "price_usd": 0.065815755,
     "volume_24h_usd": 14.92776,
-    "open_interest_base": 463204.0,
-    "open_interest_usd": 31917.736780944,
+    "open_interest_base": 462999.0,
+    "open_interest_usd": 30472.628749245003,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1753,10 +1753,10 @@
     "market_type": "CROSS",
     "symbol_raw": "EIGEN-USD",
     "leverage_max": 5,
-    "price_usd": 0.089661969,
+    "price_usd": 0.086572738,
     "volume_24h_usd": 19.98,
-    "open_interest_base": 9343.0,
-    "open_interest_usd": 837.711776367,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1841,10 +1841,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ETC-USD",
     "leverage_max": 10,
-    "price_usd": 5.35141233,
+    "price_usd": 5.21779518,
     "volume_24h_usd": 1734.0925,
     "open_interest_base": 1141.0,
-    "open_interest_usd": 6105.961468529999,
+    "open_interest_usd": 5953.50430038,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1852,10 +1852,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ETH-USD",
     "leverage_max": 50,
-    "price_usd": 1611.500241,
-    "volume_24h_usd": 48946786.4466,
-    "open_interest_base": 4636.801,
-    "open_interest_usd": 7472205.928969041,
+    "price_usd": 1581.870585,
+    "volume_24h_usd": 55247033.4267,
+    "open_interest_base": 7787.507,
+    "open_interest_usd": 12318828.253781594,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -1918,10 +1918,10 @@
     "market_type": "CROSS",
     "symbol_raw": "FIL-USD",
     "leverage_max": 10,
-    "price_usd": 0.50224433,
-    "volume_24h_usd": 43915.9395,
+    "price_usd": 0.490536097,
+    "volume_24h_usd": 0.0,
     "open_interest_base": 71436.0,
-    "open_interest_usd": 35878.32595788,
+    "open_interest_usd": 35041.936625292,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2127,10 +2127,10 @@
     "market_type": "CROSS",
     "symbol_raw": "HBAR-USD",
     "leverage_max": 5,
-    "price_usd": 0.0506268997,
-    "volume_24h_usd": 2.483,
+    "price_usd": 0.0484170578,
+    "volume_24h_usd": 5.3977,
     "open_interest_base": 353390.0,
-    "open_interest_usd": 17891.040084983,
+    "open_interest_usd": 17110.104055942,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2171,10 +2171,10 @@
     "market_type": "CROSS",
     "symbol_raw": "HYPE-USD",
     "leverage_max": 5,
-    "price_usd": 65.33461359,
-    "volume_24h_usd": 57005.2031,
-    "open_interest_base": 997.9,
-    "open_interest_usd": 65197.410901461,
+    "price_usd": 63.53608181,
+    "volume_24h_usd": 27508.4086,
+    "open_interest_base": 1085.0,
+    "open_interest_usd": 68936.64876385,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2182,10 +2182,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ICP-USD",
     "leverage_max": 5,
-    "price_usd": 1.87047277,
-    "volume_24h_usd": 295.60447,
+    "price_usd": 1.84159166,
+    "volume_24h_usd": 7.87807,
     "open_interest_base": 22045.6,
-    "open_interest_usd": 41235.694498312,
+    "open_interest_usd": 40598.993099695996,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2204,10 +2204,10 @@
     "market_type": "CROSS",
     "symbol_raw": "IMX-USD",
     "leverage_max": 5,
-    "price_usd": 0.08774178,
-    "volume_24h_usd": 1666.5715,
-    "open_interest_base": 121802.0,
-    "open_interest_usd": 10687.12428756,
+    "price_usd": 0.086875701,
+    "volume_24h_usd": 429.85795,
+    "open_interest_base": 121780.0,
+    "open_interest_usd": 10579.72286778,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2215,10 +2215,10 @@
     "market_type": "CROSS",
     "symbol_raw": "INJ-USD",
     "leverage_max": 5,
-    "price_usd": 6.28365306,
-    "volume_24h_usd": 3739.6857,
-    "open_interest_base": 8249.5,
-    "open_interest_usd": 51836.99591847,
+    "price_usd": 6.22567833,
+    "volume_24h_usd": 6547.8653,
+    "open_interest_base": 8075.5,
+    "open_interest_usd": 50275.465353915,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2281,10 +2281,10 @@
     "market_type": "CROSS",
     "symbol_raw": "JTO-USD",
     "leverage_max": 5,
-    "price_usd": 0.209579343,
+    "price_usd": 0.199346531,
     "volume_24h_usd": 13.6695,
-    "open_interest_base": 5271.0,
-    "open_interest_usd": 1104.692716953,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2292,10 +2292,10 @@
     "market_type": "CROSS",
     "symbol_raw": "JUP-USD",
     "leverage_max": 5,
-    "price_usd": 0.2400713172,
-    "volume_24h_usd": 736.53,
-    "open_interest_base": 109620.0,
-    "open_interest_usd": 26316.617791464,
+    "price_usd": 0.2295371136,
+    "volume_24h_usd": 1058.987,
+    "open_interest_base": 111900.0,
+    "open_interest_usd": 25685.20301184,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2402,10 +2402,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LDO-USD",
     "leverage_max": 5,
-    "price_usd": 0.2258,
-    "volume_24h_usd": 2070.9623,
+    "price_usd": 0.219395661,
+    "volume_24h_usd": 11.4376,
     "open_interest_base": 63309.0,
-    "open_interest_usd": 14295.1722,
+    "open_interest_usd": 13889.719902249,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2424,10 +2424,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LINK-USD",
     "leverage_max": 10,
-    "price_usd": 8.6504012,
-    "volume_24h_usd": 3819.211,
+    "price_usd": 8.537077388,
+    "volume_24h_usd": 1595.356,
     "open_interest_base": 17201.0,
-    "open_interest_usd": 148795.5510412,
+    "open_interest_usd": 146846.268150988,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2457,10 +2457,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LTC-USD",
     "leverage_max": 10,
-    "price_usd": 40.17852685,
-    "volume_24h_usd": 4122.691,
-    "open_interest_base": 4337.8,
-    "open_interest_usd": 174286.41376993,
+    "price_usd": 39.527,
+    "volume_24h_usd": 3674.849,
+    "open_interest_base": 4342.3,
+    "open_interest_usd": 171638.0921,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2677,10 +2677,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MON-USD",
     "leverage_max": 5,
-    "price_usd": 0.0085529294,
+    "price_usd": 0.008338,
     "volume_24h_usd": 200.8836,
-    "open_interest_base": 1187600.0,
-    "open_interest_usd": 10157.458955439999,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2743,10 +2743,10 @@
     "market_type": "CROSS",
     "symbol_raw": "NEAR-USD",
     "leverage_max": 10,
-    "price_usd": 3.482848663,
-    "volume_24h_usd": 7456.492,
-    "open_interest_base": 30185.0,
-    "open_interest_usd": 105129.786892655,
+    "price_usd": 3.301524049,
+    "volume_24h_usd": 10767.956,
+    "open_interest_base": 30476.0,
+    "open_interest_usd": 100617.24691732401,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2886,10 +2886,10 @@
     "market_type": "CROSS",
     "symbol_raw": "OP-USD",
     "leverage_max": 10,
-    "price_usd": 0.073468256,
+    "price_usd": 0.071373445,
     "volume_24h_usd": 0.0,
-    "open_interest_base": 336374.0,
-    "open_interest_usd": 24712.811143744,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2952,10 +2952,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PAXG-USD",
     "leverage_max": 5,
-    "price_usd": 3717.13,
-    "volume_24h_usd": 33023.361,
-    "open_interest_base": 15.123,
-    "open_interest_usd": 56214.156989999996,
+    "price_usd": 3623.873918,
+    "volume_24h_usd": 31121.491,
+    "open_interest_base": 15.204,
+    "open_interest_usd": 55097.379049272,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2974,10 +2974,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PENDLE-USD",
     "leverage_max": 5,
-    "price_usd": 1.150237158,
-    "volume_24h_usd": 1145.142,
-    "open_interest_base": 14953.0,
-    "open_interest_usd": 17199.496223574,
+    "price_usd": 1.105988928,
+    "volume_24h_usd": 0.0,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -2985,10 +2985,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PENGU-USD",
     "leverage_max": 5,
-    "price_usd": 0.0040783226,
-    "volume_24h_usd": 923.6209,
-    "open_interest_base": 1374700.0,
-    "open_interest_usd": 5606.47007822,
+    "price_usd": 0.0038750662,
+    "volume_24h_usd": 0.831,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3007,10 +3007,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PEPE-USD",
     "leverage_max": 10,
-    "price_usd": 3.3388858313e-06,
-    "volume_24h_usd": 6425.878,
+    "price_usd": 3.252117889e-06,
+    "volume_24h_usd": 3269.712,
     "open_interest_base": 3250000000.0,
-    "open_interest_usd": 10851.378951724999,
+    "open_interest_usd": 10569.38313925,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3084,10 +3084,10 @@
     "market_type": "CROSS",
     "symbol_raw": "POL-USD",
     "leverage_max": 5,
-    "price_usd": 0.06877,
-    "volume_24h_usd": 1384.9181,
-    "open_interest_base": 209260.0,
-    "open_interest_usd": 14390.8102,
+    "price_usd": 0.0674887434,
+    "volume_24h_usd": 6673.5179,
+    "open_interest_base": 306580.0,
+    "open_interest_usd": 20690.698951571998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3150,10 +3150,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PUMP-USD",
     "leverage_max": 5,
-    "price_usd": 0.002623,
-    "volume_24h_usd": 4147.1186,
+    "price_usd": 0.002639,
+    "volume_24h_usd": 4162.3324,
     "open_interest_base": 1768000.0,
-    "open_interest_usd": 4637.464,
+    "open_interest_usd": 4665.7519999999995,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3161,10 +3161,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PYTH-USD",
     "leverage_max": 5,
-    "price_usd": 0.0463258785,
-    "volume_24h_usd": 2288.0753,
-    "open_interest_base": 2961670.0,
-    "open_interest_usd": 137201.964577095,
+    "price_usd": 0.0455348505,
+    "volume_24h_usd": 3346.7145,
+    "open_interest_base": 2967780.0,
+    "open_interest_usd": 135137.41861689,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3216,10 +3216,10 @@
     "market_type": "CROSS",
     "symbol_raw": "RENDER-USD",
     "leverage_max": 5,
-    "price_usd": 1.2348,
-    "volume_24h_usd": 924.682,
-    "open_interest_base": 5422.0,
-    "open_interest_usd": 6695.085599999999,
+    "price_usd": 1.215378076,
+    "volume_24h_usd": 6704.973,
+    "open_interest_base": 8508.0,
+    "open_interest_usd": 10340.436670608,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3249,10 +3249,10 @@
     "market_type": "CROSS",
     "symbol_raw": "RUNE-USD",
     "leverage_max": 5,
-    "price_usd": 0.527194763,
+    "price_usd": 0.508769046,
     "volume_24h_usd": 0.0,
-    "open_interest_base": 31445.0,
-    "open_interest_usd": 16577.639322535,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3326,10 +3326,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SEI-USD",
     "leverage_max": 5,
-    "price_usd": 0.0340627555,
-    "volume_24h_usd": 765.3811,
-    "open_interest_base": 1665540.0,
-    "open_interest_usd": 56732.88179547,
+    "price_usd": 0.0338787502,
+    "volume_24h_usd": 4524.2028,
+    "open_interest_base": 1604770.0,
+    "open_interest_usd": 54367.601958454004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3403,10 +3403,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SOL-USD",
     "leverage_max": 20,
-    "price_usd": 69.2765958,
-    "volume_24h_usd": 1901142.34,
-    "open_interest_base": 125026.6,
-    "open_interest_usd": 8661417.23244828,
+    "price_usd": 67.7959298,
+    "volume_24h_usd": 1648950.383,
+    "open_interest_base": 125860.3,
+    "open_interest_usd": 8532816.06340694,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3458,10 +3458,10 @@
     "market_type": "CROSS",
     "symbol_raw": "STRK-USD",
     "leverage_max": 5,
-    "price_usd": 0.034115868,
-    "volume_24h_usd": 3844.12936,
-    "open_interest_base": 444325.0,
-    "open_interest_usd": 15158.5330491,
+    "price_usd": 0.030895218,
+    "volume_24h_usd": 2507.91337,
+    "open_interest_base": 0.0,
+    "open_interest_usd": 0.0,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3480,10 +3480,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SUI-USD",
     "leverage_max": 10,
-    "price_usd": 0.656023612,
-    "volume_24h_usd": 3082.171,
-    "open_interest_base": 59990.0,
-    "open_interest_usd": 39354.85648388,
+    "price_usd": 0.6397683012,
+    "volume_24h_usd": 5187.206,
+    "open_interest_base": 61960.0,
+    "open_interest_usd": 39640.043942352,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3535,10 +3535,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TAO-USD",
     "leverage_max": 5,
-    "price_usd": 176.38194,
-    "volume_24h_usd": 8298.379,
-    "open_interest_base": 100.95,
-    "open_interest_usd": 17805.756843,
+    "price_usd": 170.309004,
+    "volume_24h_usd": 10896.8718,
+    "open_interest_base": 106.25,
+    "open_interest_usd": 18095.331674999998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3568,10 +3568,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TIA-USD",
     "leverage_max": 10,
-    "price_usd": 0.30625082,
-    "volume_24h_usd": 978.21937,
+    "price_usd": 0.29968679,
+    "volume_24h_usd": 5559.52178,
     "open_interest_base": 107756.6,
-    "open_interest_usd": 33000.547110412,
+    "open_interest_usd": 32293.229555314,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3678,10 +3678,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TRX-USD",
     "leverage_max": 10,
-    "price_usd": 0.28245560482,
-    "volume_24h_usd": 18363.996,
-    "open_interest_base": 525700.0,
-    "open_interest_usd": 148486.911453874,
+    "price_usd": 0.28054090763,
+    "volume_24h_usd": 4846.216,
+    "open_interest_base": 526400.0,
+    "open_interest_usd": 147676.733776432,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3733,10 +3733,10 @@
     "market_type": "CROSS",
     "symbol_raw": "UNI-USD",
     "leverage_max": 10,
-    "price_usd": 4.54569761,
-    "volume_24h_usd": 9241.2392,
-    "open_interest_base": 19905.0,
-    "open_interest_usd": 90482.11092705,
+    "price_usd": 4.299053953,
+    "volume_24h_usd": 13140.1714,
+    "open_interest_base": 20082.0,
+    "open_interest_usd": 86333.601484146,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3887,10 +3887,10 @@
     "market_type": "CROSS",
     "symbol_raw": "WLD-USD",
     "leverage_max": 10,
-    "price_usd": 0.23582475,
-    "volume_24h_usd": 2718.1687,
-    "open_interest_base": 170126.0,
-    "open_interest_usd": 40119.9214185,
+    "price_usd": 0.228893383,
+    "volume_24h_usd": 1454.7744,
+    "open_interest_base": 174048.0,
+    "open_interest_usd": 39838.435524384004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3986,10 +3986,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XLM-USD",
     "leverage_max": 10,
-    "price_usd": 0.1174121405,
-    "volume_24h_usd": 143.35,
+    "price_usd": 0.1129630692,
+    "volume_24h_usd": 1962.568,
     "open_interest_base": 216480.0,
-    "open_interest_usd": 25417.38017544,
+    "open_interest_usd": 24454.245220416,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -3997,10 +3997,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XMR-USD",
     "leverage_max": 5,
-    "price_usd": 362.2524408,
-    "volume_24h_usd": 11784.8707,
+    "price_usd": 340.0904172,
+    "volume_24h_usd": 10844.6136,
     "open_interest_base": 122.52,
-    "open_interest_usd": 44383.169046815994,
+    "open_interest_usd": 41667.877915344,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4019,10 +4019,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XRP-USD",
     "leverage_max": 10,
-    "price_usd": 0.8623101437,
-    "volume_24h_usd": 86771.668,
-    "open_interest_base": 282440.0,
-    "open_interest_usd": 243550.87698662802,
+    "price_usd": 0.8232961808,
+    "volume_24h_usd": 88556.069,
+    "open_interest_base": 287060.0,
+    "open_interest_usd": 236335.401660448,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4074,10 +4074,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ZEC-USD",
     "leverage_max": 5,
-    "price_usd": 951.53,
-    "volume_24h_usd": 48880.811,
-    "open_interest_base": 141.4,
-    "open_interest_usd": 134546.342,
+    "price_usd": 940.561561,
+    "volume_24h_usd": 70090.312,
+    "open_interest_base": 139.6,
+    "open_interest_usd": 131302.3939156,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4173,10 +4173,10 @@
     "market_type": "CROSS",
     "symbol_raw": "0G-USD",
     "leverage_max": 3,
-    "price_usd": 0.096282,
-    "volume_24h_usd": 581086.1214390002,
-    "open_interest_base": 5328444.0,
-    "open_interest_usd": 513033.245208,
+    "price_usd": 0.0926,
+    "volume_24h_usd": 187572.998877,
+    "open_interest_base": 5256870.0,
+    "open_interest_usd": 486786.162,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4184,10 +4184,10 @@
     "market_type": "CROSS",
     "symbol_raw": "2Z-USD",
     "leverage_max": 3,
-    "price_usd": 0.015233,
-    "volume_24h_usd": 753072.828889,
-    "open_interest_base": 29657538.0,
-    "open_interest_usd": 451773.276354,
+    "price_usd": 0.014873,
+    "volume_24h_usd": 595801.8803990005,
+    "open_interest_base": 29936138.0,
+    "open_interest_usd": 445240.18047400005,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4195,10 +4195,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AAVE-USD",
     "leverage_max": 10,
-    "price_usd": 93.2166,
-    "volume_24h_usd": 13642567.9016,
-    "open_interest_base": 356233.64,
-    "open_interest_usd": 33206888.726424,
+    "price_usd": 89.83,
+    "volume_24h_usd": 9152938.390130011,
+    "open_interest_base": 349051.66,
+    "open_interest_usd": 31355310.617799997,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4206,10 +4206,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ACE-USD",
     "leverage_max": 3,
-    "price_usd": 0.0777,
-    "volume_24h_usd": 408542.9254529999,
-    "open_interest_base": 3120154.36,
-    "open_interest_usd": 242435.99377200002,
+    "price_usd": 0.0774,
+    "volume_24h_usd": 281927.042075,
+    "open_interest_base": 3093961.88,
+    "open_interest_usd": 239472.64951199997,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4217,10 +4217,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ADA-USD",
     "leverage_max": 10,
-    "price_usd": 0.141744,
-    "volume_24h_usd": 12233552.772950003,
-    "open_interest_base": 140784392.0,
-    "open_interest_usd": 19955342.859648,
+    "price_usd": 0.1396,
+    "volume_24h_usd": 10727493.019320002,
+    "open_interest_base": 143630416.0,
+    "open_interest_usd": 20050806.0736,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4228,10 +4228,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AERO-USD",
     "leverage_max": 3,
-    "price_usd": 0.36835,
-    "volume_24h_usd": 3023216.9109500004,
-    "open_interest_base": 17685546.0,
-    "open_interest_usd": 6514470.8691,
+    "price_usd": 0.36065,
+    "volume_24h_usd": 1933296.168989999,
+    "open_interest_base": 17346480.0,
+    "open_interest_usd": 6256008.012,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4261,10 +4261,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AIXBT-USD",
     "leverage_max": 3,
-    "price_usd": 0.01216,
-    "volume_24h_usd": 100098.380565,
-    "open_interest_base": 10620182.0,
-    "open_interest_usd": 129141.41312000001,
+    "price_usd": 0.012035,
+    "volume_24h_usd": 81318.343718,
+    "open_interest_base": 10626116.0,
+    "open_interest_usd": 127885.30606,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4272,10 +4272,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ALGO-USD",
     "leverage_max": 5,
-    "price_usd": 0.09625,
-    "volume_24h_usd": 14744002.13541301,
-    "open_interest_base": 39070094.0,
-    "open_interest_usd": 3760496.5475,
+    "price_usd": 0.104035,
+    "volume_24h_usd": 15422337.637622997,
+    "open_interest_base": 54260230.0,
+    "open_interest_usd": 5644963.02805,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4283,10 +4283,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ALT-USD",
     "leverage_max": 3,
-    "price_usd": 0.004225,
-    "volume_24h_usd": 173756.972127,
-    "open_interest_base": 119937448.0,
-    "open_interest_usd": 506735.7177999999,
+    "price_usd": 0.00417,
+    "volume_24h_usd": 116811.2408160001,
+    "open_interest_base": 118246166.0,
+    "open_interest_usd": 493086.51222000003,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4294,10 +4294,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ANIME-USD",
     "leverage_max": 3,
-    "price_usd": 0.002104,
-    "volume_24h_usd": 376810.2549929998,
-    "open_interest_base": 143184042.0,
-    "open_interest_usd": 301259.224368,
+    "price_usd": 0.002038,
+    "volume_24h_usd": 248536.350835,
+    "open_interest_base": 140904968.0,
+    "open_interest_usd": 287164.324784,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4305,10 +4305,10 @@
     "market_type": "CROSS",
     "symbol_raw": "APE-USD",
     "leverage_max": 5,
-    "price_usd": 0.05014,
-    "volume_24h_usd": 4957970.298436,
-    "open_interest_base": 36579961.2,
-    "open_interest_usd": 1834119.254568,
+    "price_usd": 0.04419,
+    "volume_24h_usd": 3586264.620585999,
+    "open_interest_base": 40254932.6,
+    "open_interest_usd": 1778865.471594,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4316,10 +4316,10 @@
     "market_type": "CROSS",
     "symbol_raw": "APEX-USD",
     "leverage_max": 3,
-    "price_usd": 0.1281,
-    "volume_24h_usd": 140402.71606,
-    "open_interest_base": 2370744.0,
-    "open_interest_usd": 303692.3064,
+    "price_usd": 0.13395,
+    "volume_24h_usd": 125824.3659200001,
+    "open_interest_base": 2385128.0,
+    "open_interest_usd": 319487.89560000005,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4327,10 +4327,10 @@
     "market_type": "CROSS",
     "symbol_raw": "APT-USD",
     "leverage_max": 10,
-    "price_usd": 0.3809,
-    "volume_24h_usd": 2855843.530927001,
-    "open_interest_base": 6087795.239999999,
-    "open_interest_usd": 2318841.2069159998,
+    "price_usd": 0.377,
+    "volume_24h_usd": 2060399.1491950003,
+    "open_interest_base": 6010171.640000001,
+    "open_interest_usd": 2265834.7082800004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4338,10 +4338,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AR-USD",
     "leverage_max": 5,
-    "price_usd": 2.136,
-    "volume_24h_usd": 573341.964429,
-    "open_interest_base": 222556.06,
-    "open_interest_usd": 475379.74416,
+    "price_usd": 2.108,
+    "volume_24h_usd": 493847.8607749998,
+    "open_interest_base": 224309.7,
+    "open_interest_usd": 472844.84760000004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4349,10 +4349,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ARB-USD",
     "leverage_max": 10,
-    "price_usd": 0.12122,
-    "volume_24h_usd": 7317912.251195,
-    "open_interest_base": 53006575.99999999,
-    "open_interest_usd": 6425457.142719999,
+    "price_usd": 0.12019,
+    "volume_24h_usd": 5448728.997936997,
+    "open_interest_base": 54172154.00000002,
+    "open_interest_usd": 6510951.189260003,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4371,10 +4371,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ASTER-USD",
     "leverage_max": 5,
-    "price_usd": 0.39865,
-    "volume_24h_usd": 7427795.79196,
-    "open_interest_base": 26187730.0,
-    "open_interest_usd": 10439738.5645,
+    "price_usd": 0.408837,
+    "volume_24h_usd": 5724244.243289996,
+    "open_interest_base": 25206060.0,
+    "open_interest_usd": 10305169.95222,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4382,10 +4382,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ATOM-USD",
     "leverage_max": 5,
-    "price_usd": 1.117,
-    "volume_24h_usd": 1107389.7269989997,
-    "open_interest_base": 2983501.54,
-    "open_interest_usd": 3332571.22018,
+    "price_usd": 1.1055,
+    "volume_24h_usd": 700797.5643689998,
+    "open_interest_base": 2980436.42,
+    "open_interest_usd": 3294872.46231,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4393,10 +4393,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AVAX-USD",
     "leverage_max": 10,
-    "price_usd": 6.279,
-    "volume_24h_usd": 12459219.936097996,
-    "open_interest_base": 1725976.0199999998,
-    "open_interest_usd": 10837403.42958,
+    "price_usd": 6.131,
+    "volume_24h_usd": 9592996.600499991,
+    "open_interest_base": 1733791.68,
+    "open_interest_usd": 10629876.79008,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4404,10 +4404,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AVNT-USD",
     "leverage_max": 5,
-    "price_usd": 0.057535,
-    "volume_24h_usd": 313444.1988550002,
-    "open_interest_base": 9722130.0,
-    "open_interest_usd": 559362.7495500001,
+    "price_usd": 0.056502,
+    "volume_24h_usd": 246914.853247,
+    "open_interest_base": 9600948.0,
+    "open_interest_usd": 542472.763896,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4415,10 +4415,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AXS-USD",
     "leverage_max": 5,
-    "price_usd": 0.59265,
-    "volume_24h_usd": 140456.320513,
-    "open_interest_base": 360872.2,
-    "open_interest_usd": 213870.90933000002,
+    "price_usd": 0.58346,
+    "volume_24h_usd": 124643.826815,
+    "open_interest_base": 368243.8,
+    "open_interest_usd": 214855.52754799998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4426,10 +4426,10 @@
     "market_type": "CROSS",
     "symbol_raw": "AZTEC-USD",
     "leverage_max": 3,
-    "price_usd": 0.0081,
-    "volume_24h_usd": 204292.562064,
-    "open_interest_base": 82635204.0,
-    "open_interest_usd": 669345.1524,
+    "price_usd": 0.007875,
+    "volume_24h_usd": 113851.940568,
+    "open_interest_base": 82895254.0,
+    "open_interest_usd": 652800.12525,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4437,10 +4437,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BABY-USD",
     "leverage_max": 3,
-    "price_usd": 0.007967,
-    "volume_24h_usd": 350754.7216059999,
-    "open_interest_base": 22885988.0,
-    "open_interest_usd": 182332.66639600002,
+    "price_usd": 0.007678,
+    "volume_24h_usd": 139367.8106420001,
+    "open_interest_base": 25450604.0,
+    "open_interest_usd": 195409.737512,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4459,10 +4459,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BANANA-USD",
     "leverage_max": 3,
-    "price_usd": 2.615,
-    "volume_24h_usd": 59621.65038,
-    "open_interest_base": 46750.4,
-    "open_interest_usd": 122252.29600000002,
+    "price_usd": 2.61805,
+    "volume_24h_usd": 40447.52445,
+    "open_interest_base": 46235.4,
+    "open_interest_usd": 121046.58897000001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4470,10 +4470,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BCH-USD",
     "leverage_max": 10,
-    "price_usd": 208.075,
-    "volume_24h_usd": 4238989.774619998,
-    "open_interest_base": 14428.642,
-    "open_interest_usd": 3002239.6841499996,
+    "price_usd": 202.217,
+    "volume_24h_usd": 2972979.17216,
+    "open_interest_base": 14606.906,
+    "open_interest_usd": 2953764.7106020004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4481,10 +4481,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BERA-USD",
     "leverage_max": 5,
-    "price_usd": 0.07442,
-    "volume_24h_usd": 1050673.0823920006,
-    "open_interest_base": 23584575.6,
-    "open_interest_usd": 1755164.1161520001,
+    "price_usd": 0.07562,
+    "volume_24h_usd": 719293.1447459995,
+    "open_interest_base": 23477408.400000002,
+    "open_interest_usd": 1775361.6232080003,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4492,10 +4492,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BIGTIME-USD",
     "leverage_max": 3,
-    "price_usd": 0.003877,
-    "volume_24h_usd": 285666.4346109999,
-    "open_interest_base": 82999332.0,
-    "open_interest_usd": 321788.410164,
+    "price_usd": 0.005556,
+    "volume_24h_usd": 2313990.08358,
+    "open_interest_base": 276195678.0,
+    "open_interest_usd": 1534543.1869680001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4503,10 +4503,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BIO-USD",
     "leverage_max": 3,
-    "price_usd": 0.014025,
-    "volume_24h_usd": 182120.043905,
-    "open_interest_base": 34897786.0,
-    "open_interest_usd": 489441.44865,
+    "price_usd": 0.013699,
+    "volume_24h_usd": 108683.576012,
+    "open_interest_base": 34875122.0,
+    "open_interest_usd": 477754.296278,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4525,10 +4525,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BLUR-USD",
     "leverage_max": 3,
-    "price_usd": 0.003827,
-    "volume_24h_usd": 219119.441882,
-    "open_interest_base": 180610442.0,
-    "open_interest_usd": 691196.1615340001,
+    "price_usd": 0.003747,
+    "volume_24h_usd": 173190.370756,
+    "open_interest_base": 172061488.0,
+    "open_interest_usd": 644714.395536,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4547,10 +4547,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BNB-USD",
     "leverage_max": 10,
-    "price_usd": 521.453,
-    "volume_24h_usd": 23619458.19470001,
-    "open_interest_base": 45886.992,
-    "open_interest_usd": 23927909.639376,
+    "price_usd": 504.957,
+    "volume_24h_usd": 20876659.556679998,
+    "open_interest_base": 46218.676,
+    "open_interest_usd": 23338443.976932,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4569,10 +4569,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BOME-USD",
     "leverage_max": 3,
-    "price_usd": 0.000508,
-    "volume_24h_usd": 140101.060314,
-    "open_interest_base": 405858992.0,
-    "open_interest_usd": 206176.367936,
+    "price_usd": 0.000487,
+    "volume_24h_usd": 127318.9599410001,
+    "open_interest_base": 383369856.0,
+    "open_interest_usd": 186701.119872,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4580,10 +4580,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BRETT-USD",
     "leverage_max": 3,
-    "price_usd": 0.003116,
-    "volume_24h_usd": 87839.15044,
-    "open_interest_base": 48993116.0,
-    "open_interest_usd": 152662.54945599998,
+    "price_usd": 0.003019,
+    "volume_24h_usd": 78197.383034,
+    "open_interest_base": 50803802.0,
+    "open_interest_usd": 153376.678238,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4591,10 +4591,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BSV-USD",
     "leverage_max": 3,
-    "price_usd": 13.21,
-    "volume_24h_usd": 250873.65359,
-    "open_interest_base": 36635.22,
-    "open_interest_usd": 483951.25620000006,
+    "price_usd": 12.69,
+    "volume_24h_usd": 229601.93923,
+    "open_interest_base": 35009.88,
+    "open_interest_usd": 444275.37719999993,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4602,10 +4602,10 @@
     "market_type": "CROSS",
     "symbol_raw": "BTC-USD",
     "leverage_max": 40,
-    "price_usd": 52997.6,
-    "volume_24h_usd": 16857033939.848736,
-    "open_interest_base": 45599.43522,
-    "open_interest_usd": 2416660628.015472,
+    "price_usd": 51722.0,
+    "volume_24h_usd": 13912213437.461653,
+    "open_interest_base": 46745.5114,
+    "open_interest_usd": 2417771340.6308002,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4613,10 +4613,10 @@
     "market_type": "CROSS",
     "symbol_raw": "CAKE-USD",
     "leverage_max": 3,
-    "price_usd": 1.4596,
-    "volume_24h_usd": 584842.4564100002,
-    "open_interest_base": 587382.5999999999,
-    "open_interest_usd": 857343.6429599999,
+    "price_usd": 1.421,
+    "volume_24h_usd": 397175.5079699999,
+    "open_interest_base": 670405.0,
+    "open_interest_usd": 952645.505,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4635,10 +4635,10 @@
     "market_type": "CROSS",
     "symbol_raw": "CASHCAT-USD",
     "leverage_max": 3,
-    "price_usd": 0.0509,
-    "volume_24h_usd": 9321759.414070005,
-    "open_interest_base": 168843494.0,
-    "open_interest_usd": 8594133.8446,
+    "price_usd": 0.050561,
+    "volume_24h_usd": 9258824.16160598,
+    "open_interest_base": 163851258.0,
+    "open_interest_usd": 8284483.455738001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4657,10 +4657,10 @@
     "market_type": "CROSS",
     "symbol_raw": "CC-USD",
     "leverage_max": 3,
-    "price_usd": 0.072435,
-    "volume_24h_usd": 1386989.5930569996,
-    "open_interest_base": 58397078.0,
-    "open_interest_usd": 4229992.34493,
+    "price_usd": 0.070465,
+    "volume_24h_usd": 1278025.4656810001,
+    "open_interest_base": 59837844.0,
+    "open_interest_usd": 4216473.67746,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4668,10 +4668,10 @@
     "market_type": "CROSS",
     "symbol_raw": "CELO-USD",
     "leverage_max": 3,
-    "price_usd": 0.055315,
-    "volume_24h_usd": 75158.77899,
-    "open_interest_base": 8524790.0,
-    "open_interest_usd": 471548.75885000004,
+    "price_usd": 0.05486,
+    "volume_24h_usd": 60035.705181,
+    "open_interest_base": 8506894.0,
+    "open_interest_usd": 466688.20484,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4679,10 +4679,10 @@
     "market_type": "CROSS",
     "symbol_raw": "CFX-USD",
     "leverage_max": 5,
-    "price_usd": 0.032145,
-    "volume_24h_usd": 140744.315927,
-    "open_interest_base": 39376854.0,
-    "open_interest_usd": 1265768.97183,
+    "price_usd": 0.031231,
+    "volume_24h_usd": 127796.15654,
+    "open_interest_base": 39188260.0,
+    "open_interest_usd": 1223888.54806,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4701,10 +4701,10 @@
     "market_type": "CROSS",
     "symbol_raw": "CHIP-USD",
     "leverage_max": 3,
-    "price_usd": 0.02597,
-    "volume_24h_usd": 2373418.9936420005,
-    "open_interest_base": 112896576.0,
-    "open_interest_usd": 2931924.07872,
+    "price_usd": 0.024976,
+    "volume_24h_usd": 964115.4686960006,
+    "open_interest_base": 108425064.0,
+    "open_interest_usd": 2708024.3984640003,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4712,10 +4712,10 @@
     "market_type": "CROSS",
     "symbol_raw": "COMP-USD",
     "leverage_max": 5,
-    "price_usd": 17.709,
-    "volume_24h_usd": 90426.97811,
-    "open_interest_base": 26301.24,
-    "open_interest_usd": 465768.65916000004,
+    "price_usd": 17.635,
+    "volume_24h_usd": 90554.96746,
+    "open_interest_base": 26628.5,
+    "open_interest_usd": 469593.59750000003,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4723,10 +4723,10 @@
     "market_type": "CROSS",
     "symbol_raw": "CRV-USD",
     "leverage_max": 10,
-    "price_usd": 0.1625,
-    "volume_24h_usd": 5226794.694037,
-    "open_interest_base": 30478621.799999986,
-    "open_interest_usd": 4952776.042499998,
+    "price_usd": 0.155,
+    "volume_24h_usd": 3996362.524505,
+    "open_interest_base": 30872604.200000003,
+    "open_interest_usd": 4785253.651000001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4745,10 +4745,10 @@
     "market_type": "CROSS",
     "symbol_raw": "DASH-USD",
     "leverage_max": 5,
-    "price_usd": 32.3825,
-    "volume_24h_usd": 720122.97205,
-    "open_interest_base": 48912.92,
-    "open_interest_usd": 1583922.6319,
+    "price_usd": 32.1245,
+    "volume_24h_usd": 598727.3144599999,
+    "open_interest_base": 48767.52,
+    "open_interest_usd": 1566632.1962399997,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4756,10 +4756,10 @@
     "market_type": "CROSS",
     "symbol_raw": "DOGE-USD",
     "leverage_max": 10,
-    "price_usd": 0.057108,
-    "volume_24h_usd": 24606807.069717996,
-    "open_interest_base": 394671620.0,
-    "open_interest_usd": 22538906.874959998,
+    "price_usd": 0.05581,
+    "volume_24h_usd": 19770629.200308997,
+    "open_interest_base": 388482974.0,
+    "open_interest_usd": 21681234.77894,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4778,10 +4778,10 @@
     "market_type": "CROSS",
     "symbol_raw": "DOT-USD",
     "leverage_max": 10,
-    "price_usd": 0.64047,
-    "volume_24h_usd": 5231295.317178002,
-    "open_interest_base": 7711532.399999999,
-    "open_interest_usd": 4939005.156227999,
+    "price_usd": 0.60252,
+    "volume_24h_usd": 4134459.539284999,
+    "open_interest_base": 7954208.0,
+    "open_interest_usd": 4792569.404159999,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4789,10 +4789,10 @@
     "market_type": "CROSS",
     "symbol_raw": "DYDX-USD",
     "leverage_max": 5,
-    "price_usd": 0.06901,
-    "volume_24h_usd": 141728.344847,
-    "open_interest_base": 15964209.200000001,
-    "open_interest_usd": 1101690.0768920002,
+    "price_usd": 0.06592,
+    "volume_24h_usd": 177879.607849,
+    "open_interest_base": 15820083.6,
+    "open_interest_usd": 1042859.9109120001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4800,10 +4800,10 @@
     "market_type": "CROSS",
     "symbol_raw": "DYM-USD",
     "leverage_max": 3,
-    "price_usd": 0.01027,
-    "volume_24h_usd": 109477.349101,
-    "open_interest_base": 17235330.600000005,
-    "open_interest_usd": 177006.84526200005,
+    "price_usd": 0.01016,
+    "volume_24h_usd": 72159.4121100001,
+    "open_interest_base": 16725373.6,
+    "open_interest_usd": 169929.795776,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4811,10 +4811,10 @@
     "market_type": "CROSS",
     "symbol_raw": "EIGEN-USD",
     "leverage_max": 5,
-    "price_usd": 0.0899,
-    "volume_24h_usd": 1791976.265465,
-    "open_interest_base": 10798416.22,
-    "open_interest_usd": 970777.618178,
+    "price_usd": 0.0873,
+    "volume_24h_usd": 1270011.2636100005,
+    "open_interest_base": 10691806.12,
+    "open_interest_usd": 933394.674276,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4822,10 +4822,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ENA-USD",
     "leverage_max": 10,
-    "price_usd": 0.10255,
-    "volume_24h_usd": 29886111.963645,
-    "open_interest_base": 244752212.0,
-    "open_interest_usd": 25099339.3406,
+    "price_usd": 0.098375,
+    "volume_24h_usd": 17301147.95421401,
+    "open_interest_base": 244210962.0,
+    "open_interest_usd": 24024253.38675,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4833,10 +4833,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ENS-USD",
     "leverage_max": 5,
-    "price_usd": 3.2115,
-    "volume_24h_usd": 238712.9801060001,
-    "open_interest_base": 163274.88,
-    "open_interest_usd": 524357.27712,
+    "price_usd": 3.1415,
+    "volume_24h_usd": 261419.9628860001,
+    "open_interest_base": 168473.36,
+    "open_interest_usd": 529259.06044,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4844,10 +4844,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ETC-USD",
     "leverage_max": 5,
-    "price_usd": 5.3578,
-    "volume_24h_usd": 763578.2079599999,
-    "open_interest_base": 329951.68,
-    "open_interest_usd": 1767815.111104,
+    "price_usd": 5.2264,
+    "volume_24h_usd": 451826.685532,
+    "open_interest_base": 336243.66,
+    "open_interest_usd": 1757343.864624,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4855,10 +4855,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ETH-USD",
     "leverage_max": 25,
-    "price_usd": 1614.1,
-    "volume_24h_usd": 3010766551.203134,
-    "open_interest_base": 767435.5105999998,
-    "open_interest_usd": 1238717657.6594596,
+    "price_usd": 1583.1,
+    "volume_24h_usd": 2132800892.5522423,
+    "open_interest_base": 799813.1061999988,
+    "open_interest_usd": 1266184128.4252179,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4866,10 +4866,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ETHFI-USD",
     "leverage_max": 5,
-    "price_usd": 0.43975,
-    "volume_24h_usd": 4450363.173261998,
-    "open_interest_base": 18445646.2,
-    "open_interest_usd": 8111472.916449999,
+    "price_usd": 0.4347,
+    "volume_24h_usd": 3115945.333168002,
+    "open_interest_base": 18434654.799999997,
+    "open_interest_usd": 8013544.441559998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4877,10 +4877,10 @@
     "market_type": "CROSS",
     "symbol_raw": "FARTCOIN-USD",
     "leverage_max": 10,
-    "price_usd": 0.08159,
-    "volume_24h_usd": 8188078.359395997,
-    "open_interest_base": 124091551.20000002,
-    "open_interest_usd": 10124629.662408002,
+    "price_usd": 0.07977,
+    "volume_24h_usd": 6926178.851540005,
+    "open_interest_base": 123001589.0,
+    "open_interest_usd": 9811836.75453,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4888,10 +4888,10 @@
     "market_type": "CROSS",
     "symbol_raw": "FET-USD",
     "leverage_max": 5,
-    "price_usd": 0.119595,
-    "volume_24h_usd": 2023124.7411300002,
-    "open_interest_base": 22575674.0,
-    "open_interest_usd": 2699937.73203,
+    "price_usd": 0.11885,
+    "volume_24h_usd": 1506417.5533400006,
+    "open_interest_base": 22132234.0,
+    "open_interest_usd": 2630416.0109,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4899,10 +4899,10 @@
     "market_type": "CROSS",
     "symbol_raw": "FIL-USD",
     "leverage_max": 5,
-    "price_usd": 0.50315,
-    "volume_24h_usd": 5228199.251170002,
-    "open_interest_base": 5358984.199999999,
-    "open_interest_usd": 2696372.9002299993,
+    "price_usd": 0.49105,
+    "volume_24h_usd": 2191793.11899,
+    "open_interest_base": 5163047.4,
+    "open_interest_usd": 2535314.42577,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4910,10 +4910,10 @@
     "market_type": "CROSS",
     "symbol_raw": "FOGO-USD",
     "leverage_max": 3,
-    "price_usd": 0.001554,
-    "volume_24h_usd": 1147086.0134390001,
-    "open_interest_base": 58216120.0,
-    "open_interest_usd": 90467.85048000001,
+    "price_usd": 0.001522,
+    "volume_24h_usd": 684991.9216580003,
+    "open_interest_base": 60478894.0,
+    "open_interest_usd": 92048.876668,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4965,10 +4965,10 @@
     "market_type": "CROSS",
     "symbol_raw": "GALA-USD",
     "leverage_max": 3,
-    "price_usd": 0.001333,
-    "volume_24h_usd": 848816.566728,
-    "open_interest_base": 211771688.0,
-    "open_interest_usd": 282291.660104,
+    "price_usd": 0.00135,
+    "volume_24h_usd": 740618.8877070002,
+    "open_interest_base": 208393000.0,
+    "open_interest_usd": 281330.55,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4976,10 +4976,10 @@
     "market_type": "CROSS",
     "symbol_raw": "GAS-USD",
     "leverage_max": 3,
-    "price_usd": 0.955,
-    "volume_24h_usd": 123901.160302,
-    "open_interest_base": 141769.4,
-    "open_interest_usd": 135389.777,
+    "price_usd": 0.96059,
+    "volume_24h_usd": 196411.0828949999,
+    "open_interest_base": 149365.0,
+    "open_interest_usd": 143478.52535,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4987,10 +4987,10 @@
     "market_type": "CROSS",
     "symbol_raw": "GMT-USD",
     "leverage_max": 3,
-    "price_usd": 0.004866,
-    "volume_24h_usd": 106721.276698,
-    "open_interest_base": 36682692.0,
-    "open_interest_usd": 178497.979272,
+    "price_usd": 0.004783,
+    "volume_24h_usd": 80636.048606,
+    "open_interest_base": 36671342.0,
+    "open_interest_usd": 175399.028786,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -4998,10 +4998,10 @@
     "market_type": "CROSS",
     "symbol_raw": "GMX-USD",
     "leverage_max": 3,
-    "price_usd": 8.237,
-    "volume_24h_usd": 192862.908325,
-    "open_interest_base": 78863.66,
-    "open_interest_usd": 649599.96742,
+    "price_usd": 8.323,
+    "volume_24h_usd": 155949.640668,
+    "open_interest_base": 77506.72,
+    "open_interest_usd": 645088.43056,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5009,10 +5009,10 @@
     "market_type": "CROSS",
     "symbol_raw": "GOAT-USD",
     "leverage_max": 3,
-    "price_usd": 0.011295,
-    "volume_24h_usd": 155992.8546240001,
-    "open_interest_base": 88196004.0,
-    "open_interest_usd": 996173.86518,
+    "price_usd": 0.011165,
+    "volume_24h_usd": 135102.0399190001,
+    "open_interest_base": 88059474.0,
+    "open_interest_usd": 983184.02721,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5020,10 +5020,10 @@
     "market_type": "CROSS",
     "symbol_raw": "GRAM-USD",
     "leverage_max": 5,
-    "price_usd": 0.86025,
-    "volume_24h_usd": 2948261.1522600004,
-    "open_interest_base": 9372728.0,
-    "open_interest_usd": 8062889.261999999,
+    "price_usd": 0.8315,
+    "volume_24h_usd": 2107938.0657500005,
+    "open_interest_base": 9278476.0,
+    "open_interest_usd": 7715052.794,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5031,10 +5031,10 @@
     "market_type": "CROSS",
     "symbol_raw": "GRASS-USD",
     "leverage_max": 3,
-    "price_usd": 0.31385,
-    "volume_24h_usd": 3154190.234054998,
-    "open_interest_base": 27557292.6,
-    "open_interest_usd": 8648856.282510001,
+    "price_usd": 0.3141,
+    "volume_24h_usd": 1343860.2051379997,
+    "open_interest_base": 27511665.0,
+    "open_interest_usd": 8641413.976499999,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5042,10 +5042,10 @@
     "market_type": "CROSS",
     "symbol_raw": "GRIFFAIN-USD",
     "leverage_max": 3,
-    "price_usd": 0.009936,
-    "volume_24h_usd": 398288.43105,
-    "open_interest_base": 94578284.0,
-    "open_interest_usd": 939729.829824,
+    "price_usd": 0.009592,
+    "volume_24h_usd": 362176.8210790001,
+    "open_interest_base": 93964962.0,
+    "open_interest_usd": 901311.915504,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5053,10 +5053,10 @@
     "market_type": "CROSS",
     "symbol_raw": "HBAR-USD",
     "leverage_max": 5,
-    "price_usd": 0.05067,
-    "volume_24h_usd": 3664505.9084910015,
-    "open_interest_base": 95474428.0,
-    "open_interest_usd": 4837689.26676,
+    "price_usd": 0.048522,
+    "volume_24h_usd": 2450674.006312,
+    "open_interest_base": 97832296.0,
+    "open_interest_usd": 4747018.666512,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5064,10 +5064,10 @@
     "market_type": "CROSS",
     "symbol_raw": "HEMI-USD",
     "leverage_max": 3,
-    "price_usd": 0.003,
-    "volume_24h_usd": 78332.076993,
-    "open_interest_base": 144116328.0,
-    "open_interest_usd": 432348.984,
+    "price_usd": 0.002895,
+    "volume_24h_usd": 76427.292787,
+    "open_interest_base": 143461290.0,
+    "open_interest_usd": 415320.43455,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5075,10 +5075,10 @@
     "market_type": "CROSS",
     "symbol_raw": "HMSTR-USD",
     "leverage_max": 3,
-    "price_usd": 0.000104,
-    "volume_24h_usd": 108228.935168,
-    "open_interest_base": 12350607346.0,
-    "open_interest_usd": 1284463.163984,
+    "price_usd": 0.000103,
+    "volume_24h_usd": 79832.527577,
+    "open_interest_base": 12311188856.0,
+    "open_interest_usd": 1268052.452168,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5097,10 +5097,10 @@
     "market_type": "CROSS",
     "symbol_raw": "HYPE-USD",
     "leverage_max": 10,
-    "price_usd": 65.3467,
-    "volume_24h_usd": 1357623971.967295,
-    "open_interest_base": 17936544.120000012,
-    "open_interest_usd": 1172093967.6464047,
+    "price_usd": 63.414,
+    "volume_24h_usd": 1170441318.1418886,
+    "open_interest_base": 18584626.000000007,
+    "open_interest_usd": 1178525473.1640005,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5108,10 +5108,10 @@
     "market_type": "CROSS",
     "symbol_raw": "HYPER-USD",
     "leverage_max": 3,
-    "price_usd": 0.037433,
-    "volume_24h_usd": 88384.18056,
-    "open_interest_base": 1806662.0,
-    "open_interest_usd": 67628.778646,
+    "price_usd": 0.036338,
+    "volume_24h_usd": 74917.4281,
+    "open_interest_base": 1873472.0,
+    "open_interest_usd": 68078.225536,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5119,10 +5119,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ICP-USD",
     "leverage_max": 5,
-    "price_usd": 1.8735,
-    "volume_24h_usd": 1795809.4738800004,
-    "open_interest_base": 1048567.2000000001,
-    "open_interest_usd": 1964490.6492,
+    "price_usd": 1.84318,
+    "volume_24h_usd": 967046.0105100003,
+    "open_interest_base": 1036804.4,
+    "open_interest_usd": 1911017.133992,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5141,10 +5141,10 @@
     "market_type": "CROSS",
     "symbol_raw": "IMX-USD",
     "leverage_max": 5,
-    "price_usd": 0.08785,
-    "volume_24h_usd": 160790.0850609999,
-    "open_interest_base": 6614668.200000001,
-    "open_interest_usd": 581098.60137,
+    "price_usd": 0.08725,
+    "volume_24h_usd": 101054.982503,
+    "open_interest_base": 6562953.2,
+    "open_interest_usd": 572617.6667,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5152,10 +5152,10 @@
     "market_type": "CROSS",
     "symbol_raw": "INIT-USD",
     "leverage_max": 3,
-    "price_usd": 0.11388,
-    "volume_24h_usd": 908393.7575740002,
-    "open_interest_base": 4098960.0,
-    "open_interest_usd": 466789.5648,
+    "price_usd": 0.11905,
+    "volume_24h_usd": 1284088.5653320004,
+    "open_interest_base": 4083986.0,
+    "open_interest_usd": 486198.5333,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5163,10 +5163,10 @@
     "market_type": "CROSS",
     "symbol_raw": "INJ-USD",
     "leverage_max": 5,
-    "price_usd": 6.2885,
-    "volume_24h_usd": 5693560.593649996,
-    "open_interest_base": 537062.0000000002,
-    "open_interest_usd": 3377314.3870000015,
+    "price_usd": 6.23757,
+    "volume_24h_usd": 3674297.0207600016,
+    "open_interest_base": 532339.6000000001,
+    "open_interest_usd": 3320505.5187720004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5174,10 +5174,10 @@
     "market_type": "CROSS",
     "symbol_raw": "IO-USD",
     "leverage_max": 3,
-    "price_usd": 0.0875,
-    "volume_24h_usd": 529079.3716579997,
-    "open_interest_base": 3831245.8000000003,
-    "open_interest_usd": 335234.0075,
+    "price_usd": 0.08575,
+    "volume_24h_usd": 380463.6521360001,
+    "open_interest_base": 4355761.0,
+    "open_interest_usd": 373506.50575,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5185,10 +5185,10 @@
     "market_type": "CROSS",
     "symbol_raw": "IOTA-USD",
     "leverage_max": 3,
-    "price_usd": 0.030938,
-    "volume_24h_usd": 262052.7527710001,
-    "open_interest_base": 20060134.0,
-    "open_interest_usd": 620620.425692,
+    "price_usd": 0.030065,
+    "volume_24h_usd": 243174.535583,
+    "open_interest_base": 20143426.0,
+    "open_interest_usd": 605612.1026900001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5218,10 +5218,10 @@
     "market_type": "CROSS",
     "symbol_raw": "JTO-USD",
     "leverage_max": 5,
-    "price_usd": 0.20995,
-    "volume_24h_usd": 627408.9037,
-    "open_interest_base": 5683316.0,
-    "open_interest_usd": 1193212.1942,
+    "price_usd": 0.2029,
+    "volume_24h_usd": 600694.0629500002,
+    "open_interest_base": 5860972.0,
+    "open_interest_usd": 1189191.2188,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5229,10 +5229,10 @@
     "market_type": "CROSS",
     "symbol_raw": "JUP-USD",
     "leverage_max": 10,
-    "price_usd": 0.2403,
-    "volume_24h_usd": 4532341.177990002,
-    "open_interest_base": 26861260.0,
-    "open_interest_usd": 6454760.778,
+    "price_usd": 0.229938,
+    "volume_24h_usd": 3032225.830630001,
+    "open_interest_base": 26987496.0,
+    "open_interest_usd": 6205450.8552480005,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5240,10 +5240,10 @@
     "market_type": "CROSS",
     "symbol_raw": "KAITO-USD",
     "leverage_max": 5,
-    "price_usd": 0.14984,
-    "volume_24h_usd": 944128.2775399999,
-    "open_interest_base": 2839586.0,
-    "open_interest_usd": 425483.56624,
+    "price_usd": 0.14845,
+    "volume_24h_usd": 720619.8371099998,
+    "open_interest_base": 2746484.0,
+    "open_interest_usd": 407715.5498,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5251,10 +5251,10 @@
     "market_type": "CROSS",
     "symbol_raw": "KAS-USD",
     "leverage_max": 3,
-    "price_usd": 0.024801,
-    "volume_24h_usd": 1112029.576695,
-    "open_interest_base": 59318674.0,
-    "open_interest_usd": 1471162.433874,
+    "price_usd": 0.024395,
+    "volume_24h_usd": 486109.6445829999,
+    "open_interest_base": 62196168.0,
+    "open_interest_usd": 1517275.51836,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5262,10 +5262,10 @@
     "market_type": "CROSS",
     "symbol_raw": "KBONK-USD",
     "leverage_max": 10,
-    "price_usd": 0.002076,
-    "volume_24h_usd": 1693533.5098100002,
-    "open_interest_base": 1236844988.0,
-    "open_interest_usd": 2567690.195088,
+    "price_usd": 0.002015,
+    "volume_24h_usd": 960247.3900250002,
+    "open_interest_base": 1184665400.0,
+    "open_interest_usd": 2387100.781,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5284,10 +5284,10 @@
     "market_type": "CROSS",
     "symbol_raw": "KFLOKI-USD",
     "leverage_max": 5,
-    "price_usd": 0.015455,
-    "volume_24h_usd": 65786.622979,
-    "open_interest_base": 18621002.0,
-    "open_interest_usd": 287787.58591,
+    "price_usd": 0.015297,
+    "volume_24h_usd": 56640.952113,
+    "open_interest_base": 18396170.0,
+    "open_interest_usd": 281406.21249,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5295,10 +5295,10 @@
     "market_type": "CROSS",
     "symbol_raw": "KLUNC-USD",
     "leverage_max": 3,
-    "price_usd": 0.0393,
-    "volume_24h_usd": 607479.925406,
-    "open_interest_base": 15469152.0,
-    "open_interest_usd": 607937.6736,
+    "price_usd": 0.041093,
+    "volume_24h_usd": 350653.4708079999,
+    "open_interest_base": 15223192.0,
+    "open_interest_usd": 625566.6288559999,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5306,10 +5306,10 @@
     "market_type": "CROSS",
     "symbol_raw": "KNEIRO-USD",
     "leverage_max": 3,
-    "price_usd": 0.04831,
-    "volume_24h_usd": 112795.962089,
-    "open_interest_base": 1213515.4,
-    "open_interest_usd": 58624.928973999995,
+    "price_usd": 0.04714,
+    "volume_24h_usd": 90296.606338,
+    "open_interest_base": 1201093.6,
+    "open_interest_usd": 56619.552304000004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5317,10 +5317,10 @@
     "market_type": "CROSS",
     "symbol_raw": "KPEPE-USD",
     "leverage_max": 10,
-    "price_usd": 0.003345,
-    "volume_24h_usd": 26365387.87370202,
-    "open_interest_base": 4183656618.0,
-    "open_interest_usd": 13994331.38721,
+    "price_usd": 0.003257,
+    "volume_24h_usd": 15776010.200749,
+    "open_interest_base": 3989028902.0,
+    "open_interest_usd": 12992267.133814,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5328,10 +5328,10 @@
     "market_type": "CROSS",
     "symbol_raw": "KSHIB-USD",
     "leverage_max": 10,
-    "price_usd": 0.003529,
-    "volume_24h_usd": 1046062.87625,
-    "open_interest_base": 636978208.0,
-    "open_interest_usd": 2247896.096032,
+    "price_usd": 0.003457,
+    "volume_24h_usd": 980671.5812210002,
+    "open_interest_base": 619707926.0,
+    "open_interest_usd": 2142330.300182,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5350,10 +5350,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LAYER-USD",
     "leverage_max": 3,
-    "price_usd": 0.03905,
-    "volume_24h_usd": 73411.12462,
-    "open_interest_base": 4009932.0,
-    "open_interest_usd": 156587.8446,
+    "price_usd": 0.03749,
+    "volume_24h_usd": 51893.15939,
+    "open_interest_base": 4019510.0,
+    "open_interest_usd": 150691.42990000002,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5361,10 +5361,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LDO-USD",
     "leverage_max": 5,
-    "price_usd": 0.2261,
-    "volume_24h_usd": 1818877.2454470003,
-    "open_interest_base": 20452678.200000003,
-    "open_interest_usd": 4624350.54102,
+    "price_usd": 0.2197,
+    "volume_24h_usd": 1205795.4945469995,
+    "open_interest_base": 20332806.600000005,
+    "open_interest_usd": 4467117.610020001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5372,10 +5372,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LINEA-USD",
     "leverage_max": 3,
-    "price_usd": 0.001668,
-    "volume_24h_usd": 179293.276362,
-    "open_interest_base": 413371642.0,
-    "open_interest_usd": 689503.898856,
+    "price_usd": 0.001646,
+    "volume_24h_usd": 143802.672839,
+    "open_interest_base": 408667986.0,
+    "open_interest_usd": 672667.5049559999,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5383,10 +5383,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LINK-USD",
     "leverage_max": 10,
-    "price_usd": 8.6665,
-    "volume_24h_usd": 14048344.611240001,
-    "open_interest_base": 3368945.2,
-    "open_interest_usd": 29196963.575799998,
+    "price_usd": 8.557,
+    "volume_24h_usd": 8199616.2441700045,
+    "open_interest_base": 3356766.1999999993,
+    "open_interest_usd": 28723848.373399995,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5405,10 +5405,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LIT-USD",
     "leverage_max": 5,
-    "price_usd": 2.4537,
-    "volume_24h_usd": 47176512.41899997,
-    "open_interest_base": 28252056.0,
-    "open_interest_usd": 69322069.8072,
+    "price_usd": 2.4825,
+    "volume_24h_usd": 37695056.58630002,
+    "open_interest_base": 27850398.0,
+    "open_interest_usd": 69138613.035,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5427,10 +5427,10 @@
     "market_type": "CROSS",
     "symbol_raw": "LTC-USD",
     "leverage_max": 10,
-    "price_usd": 40.2351,
-    "volume_24h_usd": 9445262.174829999,
-    "open_interest_base": 280773.6199999999,
-    "open_interest_usd": 11296954.678061996,
+    "price_usd": 39.62,
+    "volume_24h_usd": 7208829.00297,
+    "open_interest_base": 268191.38,
+    "open_interest_usd": 10625742.475599999,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5438,10 +5438,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MANTA-USD",
     "leverage_max": 3,
-    "price_usd": 0.03192,
-    "volume_24h_usd": 146241.631828,
-    "open_interest_base": 5630713.2,
-    "open_interest_usd": 179732.365344,
+    "price_usd": 0.03099,
+    "volume_24h_usd": 88803.411943,
+    "open_interest_base": 5841685.4,
+    "open_interest_usd": 181033.830546,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5482,10 +5482,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ME-USD",
     "leverage_max": 3,
-    "price_usd": 0.03166,
-    "volume_24h_usd": 135025.153378,
-    "open_interest_base": 6804239.2,
-    "open_interest_usd": 215422.213072,
+    "price_usd": 0.03109,
+    "volume_24h_usd": 98381.791443,
+    "open_interest_base": 6565975.0,
+    "open_interest_usd": 204136.16275,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5493,10 +5493,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MEGA-USD",
     "leverage_max": 3,
-    "price_usd": 0.0367,
-    "volume_24h_usd": 676025.1463150001,
-    "open_interest_base": 146880636.0,
-    "open_interest_usd": 5390519.341200001,
+    "price_usd": 0.035593,
+    "volume_24h_usd": 405077.3491949999,
+    "open_interest_base": 147188646.0,
+    "open_interest_usd": 5238885.477078,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5504,10 +5504,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MELANIA-USD",
     "leverage_max": 3,
-    "price_usd": 0.04747,
-    "volume_24h_usd": 404371.7157139999,
-    "open_interest_base": 21654837.2,
-    "open_interest_usd": 1027955.1218839999,
+    "price_usd": 0.04678,
+    "volume_24h_usd": 325119.528853,
+    "open_interest_base": 21665793.8,
+    "open_interest_usd": 1013525.8339640001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5515,10 +5515,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MEME-USD",
     "leverage_max": 3,
-    "price_usd": 0.000441,
-    "volume_24h_usd": 8733386.16646801,
-    "open_interest_base": 3561780778.0,
-    "open_interest_usd": 1570745.323098,
+    "price_usd": 0.000393,
+    "volume_24h_usd": 3583860.3880169992,
+    "open_interest_base": 3287051928.0,
+    "open_interest_usd": 1291811.4077040001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5526,10 +5526,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MERL-USD",
     "leverage_max": 3,
-    "price_usd": 0.026154,
-    "volume_24h_usd": 199975.467117,
-    "open_interest_base": 22316880.0,
-    "open_interest_usd": 583675.67952,
+    "price_usd": 0.0264,
+    "volume_24h_usd": 170576.89889,
+    "open_interest_base": 22323720.0,
+    "open_interest_usd": 589346.208,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5537,10 +5537,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MET-USD",
     "leverage_max": 3,
-    "price_usd": 0.1613,
-    "volume_24h_usd": 659248.96785,
-    "open_interest_base": 10220184.0,
-    "open_interest_usd": 1648515.6792,
+    "price_usd": 0.155202,
+    "volume_24h_usd": 520110.3324800002,
+    "open_interest_base": 10112212.0,
+    "open_interest_usd": 1569435.526824,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5559,10 +5559,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MINA-USD",
     "leverage_max": 3,
-    "price_usd": 0.04005,
-    "volume_24h_usd": 203211.0025380001,
-    "open_interest_base": 21791692.0,
-    "open_interest_usd": 872757.2646,
+    "price_usd": 0.03995,
+    "volume_24h_usd": 174263.5244129999,
+    "open_interest_base": 21627000.0,
+    "open_interest_usd": 863998.65,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5581,10 +5581,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MNT-USD",
     "leverage_max": 5,
-    "price_usd": 0.36015,
-    "volume_24h_usd": 484867.0691,
-    "open_interest_base": 4025564.0,
-    "open_interest_usd": 1449806.8746000002,
+    "price_usd": 0.35968,
+    "volume_24h_usd": 495420.7133450002,
+    "open_interest_base": 4479358.6,
+    "open_interest_usd": 1611135.701248,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5592,10 +5592,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MON-USD",
     "leverage_max": 5,
-    "price_usd": 0.00856,
-    "volume_24h_usd": 6053886.548006,
-    "open_interest_base": 2459221580.0,
-    "open_interest_usd": 21050936.724799998,
+    "price_usd": 0.008439,
+    "volume_24h_usd": 2923649.6124540004,
+    "open_interest_base": 2449132876.0,
+    "open_interest_usd": 20668232.340564,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5603,10 +5603,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MOODENG-USD",
     "leverage_max": 3,
-    "price_usd": 0.027836,
-    "volume_24h_usd": 224574.471746,
-    "open_interest_base": 11719986.0,
-    "open_interest_usd": 326237.530296,
+    "price_usd": 0.027037,
+    "volume_24h_usd": 155128.049666,
+    "open_interest_base": 11793750.0,
+    "open_interest_usd": 318867.61874999997,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5614,10 +5614,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MORPHO-USD",
     "leverage_max": 5,
-    "price_usd": 1.6235,
-    "volume_24h_usd": 1185138.710930001,
-    "open_interest_base": 1955499.0000000002,
-    "open_interest_usd": 3174752.6265000002,
+    "price_usd": 1.6034,
+    "volume_24h_usd": 1075762.0295699998,
+    "open_interest_base": 1866582.4,
+    "open_interest_usd": 2992878.2201599996,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5625,10 +5625,10 @@
     "market_type": "CROSS",
     "symbol_raw": "MOVE-USD",
     "leverage_max": 3,
-    "price_usd": 0.00422,
-    "volume_24h_usd": 169292.7578019999,
-    "open_interest_base": 63986108.0,
-    "open_interest_usd": 270021.37575999997,
+    "price_usd": 0.004638,
+    "volume_24h_usd": 212318.705507,
+    "open_interest_base": 64712384.0,
+    "open_interest_usd": 300136.036992,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5647,10 +5647,10 @@
     "market_type": "CROSS",
     "symbol_raw": "NEAR-USD",
     "leverage_max": 10,
-    "price_usd": 3.48872,
-    "volume_24h_usd": 287894288.71438986,
-    "open_interest_base": 39813580.8,
-    "open_interest_usd": 138898435.60857597,
+    "price_usd": 3.303,
+    "volume_24h_usd": 223605402.5992498,
+    "open_interest_base": 38271548.60000003,
+    "open_interest_usd": 126410925.0258001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5669,10 +5669,10 @@
     "market_type": "CROSS",
     "symbol_raw": "NEO-USD",
     "leverage_max": 5,
-    "price_usd": 1.478,
-    "volume_24h_usd": 105384.091041,
-    "open_interest_base": 213660.1,
-    "open_interest_usd": 315789.6278,
+    "price_usd": 1.4615,
+    "volume_24h_usd": 105718.854293,
+    "open_interest_base": 213844.62,
+    "open_interest_usd": 312533.91213,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5691,10 +5691,10 @@
     "market_type": "CROSS",
     "symbol_raw": "NIL-USD",
     "leverage_max": 3,
-    "price_usd": 0.041815,
-    "volume_24h_usd": 469713.804128,
-    "open_interest_base": 16105316.0,
-    "open_interest_usd": 673443.78854,
+    "price_usd": 0.04067,
+    "volume_24h_usd": 320637.2836519998,
+    "open_interest_base": 16172202.0,
+    "open_interest_usd": 657723.45534,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5702,10 +5702,10 @@
     "market_type": "CROSS",
     "symbol_raw": "NOT-USD",
     "leverage_max": 3,
-    "price_usd": 0.000269,
-    "volume_24h_usd": 207145.5345410001,
-    "open_interest_base": 661381412.0,
-    "open_interest_usd": 177911.59982799998,
+    "price_usd": 0.000258,
+    "volume_24h_usd": 146807.2572319999,
+    "open_interest_base": 660957624.0,
+    "open_interest_usd": 170527.06699199998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5724,10 +5724,10 @@
     "market_type": "CROSS",
     "symbol_raw": "NXPC-USD",
     "leverage_max": 3,
-    "price_usd": 0.12022,
-    "volume_24h_usd": 107541.8121,
-    "open_interest_base": 1187528.0,
-    "open_interest_usd": 142764.61616,
+    "price_usd": 0.117183,
+    "volume_24h_usd": 54717.67198,
+    "open_interest_base": 1183192.0,
+    "open_interest_usd": 138649.988136,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5768,10 +5768,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ONDO-USD",
     "leverage_max": 10,
-    "price_usd": 0.26865,
-    "volume_24h_usd": 4691034.229109999,
-    "open_interest_base": 31212014.0,
-    "open_interest_usd": 8385107.5611,
+    "price_usd": 0.2599,
+    "volume_24h_usd": 4246390.640940001,
+    "open_interest_base": 31602986.0,
+    "open_interest_usd": 8213616.061400001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5779,10 +5779,10 @@
     "market_type": "CROSS",
     "symbol_raw": "OP-USD",
     "leverage_max": 5,
-    "price_usd": 0.07357,
-    "volume_24h_usd": 1178748.7088560003,
-    "open_interest_base": 22331133.599999998,
-    "open_interest_usd": 1642901.4989519997,
+    "price_usd": 0.07294,
+    "volume_24h_usd": 849345.3132990003,
+    "open_interest_base": 22293912.400000002,
+    "open_interest_usd": 1626117.9704560002,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5801,10 +5801,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ORDI-USD",
     "leverage_max": 3,
-    "price_usd": 2.549,
-    "volume_24h_usd": 111422.730361,
-    "open_interest_base": 83170.1,
-    "open_interest_usd": 212000.58490000002,
+    "price_usd": 2.5145,
+    "volume_24h_usd": 98178.685333,
+    "open_interest_base": 83627.98,
+    "open_interest_usd": 210282.55571,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5834,10 +5834,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PAXG-USD",
     "leverage_max": 10,
-    "price_usd": 3724.9,
-    "volume_24h_usd": 5451937.917300001,
-    "open_interest_base": 5234.878,
-    "open_interest_usd": 19499397.0622,
+    "price_usd": 3630.087,
+    "volume_24h_usd": 4472080.3316,
+    "open_interest_base": 5170.662,
+    "open_interest_usd": 18769952.907594,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5845,10 +5845,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PENDLE-USD",
     "leverage_max": 5,
-    "price_usd": 1.1495,
-    "volume_24h_usd": 1550327.211500001,
-    "open_interest_base": 3919906.0,
-    "open_interest_usd": 4505931.947,
+    "price_usd": 1.13055,
+    "volume_24h_usd": 1196808.1831000005,
+    "open_interest_base": 3931232.0,
+    "open_interest_usd": 4444454.3376,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5856,10 +5856,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PENGU-USD",
     "leverage_max": 5,
-    "price_usd": 0.004085,
-    "volume_24h_usd": 2098602.881432,
-    "open_interest_base": 575197154.0,
-    "open_interest_usd": 2349680.37409,
+    "price_usd": 0.003954,
+    "volume_24h_usd": 2037486.1722560003,
+    "open_interest_base": 612411656.0,
+    "open_interest_usd": 2421475.687824,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5867,10 +5867,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PEOPLE-USD",
     "leverage_max": 3,
-    "price_usd": 0.004744,
-    "volume_24h_usd": 122136.441045,
-    "open_interest_base": 25683544.0,
-    "open_interest_usd": 121842.732736,
+    "price_usd": 0.004673,
+    "volume_24h_usd": 76672.604982,
+    "open_interest_base": 24699976.0,
+    "open_interest_usd": 115422.987848,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5889,10 +5889,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PNUT-USD",
     "leverage_max": 3,
-    "price_usd": 0.02793,
-    "volume_24h_usd": 521416.0903200001,
-    "open_interest_base": 12583580.6,
-    "open_interest_usd": 351459.406158,
+    "price_usd": 0.02808,
+    "volume_24h_usd": 370509.902866,
+    "open_interest_base": 12500187.6,
+    "open_interest_usd": 351005.267808,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5900,10 +5900,10 @@
     "market_type": "CROSS",
     "symbol_raw": "POL-USD",
     "leverage_max": 5,
-    "price_usd": 0.068865,
-    "volume_24h_usd": 993207.8775120005,
-    "open_interest_base": 45262234.0,
-    "open_interest_usd": 3116983.74441,
+    "price_usd": 0.067625,
+    "volume_24h_usd": 845622.0487500003,
+    "open_interest_base": 46249282.0,
+    "open_interest_usd": 3127607.6952500003,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5911,10 +5911,10 @@
     "market_type": "CROSS",
     "symbol_raw": "POLYX-USD",
     "leverage_max": 3,
-    "price_usd": 0.02471,
-    "volume_24h_usd": 77901.9947,
-    "open_interest_base": 1102002.0,
-    "open_interest_usd": 27230.469419999998,
+    "price_usd": 0.02394,
+    "volume_24h_usd": 66211.949405,
+    "open_interest_base": 1136712.0,
+    "open_interest_usd": 27212.88528,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5922,10 +5922,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PONS-USD",
     "leverage_max": 3,
-    "price_usd": 0.10955,
-    "volume_24h_usd": 6285288.918929998,
-    "open_interest_base": 54623252.0,
-    "open_interest_usd": 5983977.2566,
+    "price_usd": 0.106125,
+    "volume_24h_usd": 3228113.941248001,
+    "open_interest_base": 53858086.0,
+    "open_interest_usd": 5715689.37675,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5933,10 +5933,10 @@
     "market_type": "CROSS",
     "symbol_raw": "POPCAT-USD",
     "leverage_max": 3,
-    "price_usd": 0.02809,
-    "volume_24h_usd": 525163.067339,
-    "open_interest_base": 36946844.0,
-    "open_interest_usd": 1037836.84796,
+    "price_usd": 0.028103,
+    "volume_24h_usd": 243758.2575159999,
+    "open_interest_base": 36380988.0,
+    "open_interest_usd": 1022414.905764,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5955,10 +5955,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PROVE-USD",
     "leverage_max": 3,
-    "price_usd": 0.11797,
-    "volume_24h_usd": 109444.1962700001,
-    "open_interest_base": 1281438.0,
-    "open_interest_usd": 151171.24086000002,
+    "price_usd": 0.1175,
+    "volume_24h_usd": 58867.1597,
+    "open_interest_base": 1300418.0,
+    "open_interest_usd": 152799.115,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5966,10 +5966,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PUMP-USD",
     "leverage_max": 10,
-    "price_usd": 0.002627,
-    "volume_24h_usd": 34577501.966734,
-    "open_interest_base": 15934147750.0,
-    "open_interest_usd": 41859006.13925,
+    "price_usd": 0.002641,
+    "volume_24h_usd": 22877471.787171982,
+    "open_interest_base": 15502801216.0,
+    "open_interest_usd": 40942898.011456005,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5977,10 +5977,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PURR-USD",
     "leverage_max": 3,
-    "price_usd": 0.072656,
-    "volume_24h_usd": 1012533.4074890004,
-    "open_interest_base": 110796472.0,
-    "open_interest_usd": 8050028.469632,
+    "price_usd": 0.071288,
+    "volume_24h_usd": 807877.953149,
+    "open_interest_base": 111371044.0,
+    "open_interest_usd": 7939418.984672001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -5988,10 +5988,10 @@
     "market_type": "CROSS",
     "symbol_raw": "PYTH-USD",
     "leverage_max": 5,
-    "price_usd": 0.04639,
-    "volume_24h_usd": 1113036.3097869998,
-    "open_interest_base": 33908058.0,
-    "open_interest_usd": 1572994.8106200001,
+    "price_usd": 0.045665,
+    "volume_24h_usd": 941624.2716740004,
+    "open_interest_base": 33968382.0,
+    "open_interest_usd": 1551166.1640299999,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6010,10 +6010,10 @@
     "market_type": "CROSS",
     "symbol_raw": "RENDER-USD",
     "leverage_max": 5,
-    "price_usd": 1.237,
-    "volume_24h_usd": 914636.7608599996,
-    "open_interest_base": 1367714.8,
-    "open_interest_usd": 1691863.2076,
+    "price_usd": 1.219,
+    "volume_24h_usd": 734059.3234999999,
+    "open_interest_base": 1414209.1999999997,
+    "open_interest_usd": 1723921.0147999998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6032,10 +6032,10 @@
     "market_type": "CROSS",
     "symbol_raw": "RESOLV-USD",
     "leverage_max": 3,
-    "price_usd": 0.01207,
-    "volume_24h_usd": 253109.0133400001,
-    "open_interest_base": 115192998.0,
-    "open_interest_usd": 1390379.4858600001,
+    "price_usd": 0.01197,
+    "volume_24h_usd": 207335.861189,
+    "open_interest_base": 115226784.0,
+    "open_interest_usd": 1379264.60448,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6043,10 +6043,10 @@
     "market_type": "CROSS",
     "symbol_raw": "REZ-USD",
     "leverage_max": 3,
-    "price_usd": 0.002688,
-    "volume_24h_usd": 489079.6954129998,
-    "open_interest_base": 96810220.0,
-    "open_interest_usd": 260225.87136,
+    "price_usd": 0.00269,
+    "volume_24h_usd": 318045.1137740001,
+    "open_interest_base": 124040958.0,
+    "open_interest_usd": 333670.17702,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6076,10 +6076,10 @@
     "market_type": "CROSS",
     "symbol_raw": "RSR-USD",
     "leverage_max": 3,
-    "price_usd": 0.001157,
-    "volume_24h_usd": 109824.0234399999,
-    "open_interest_base": 165258534.0,
-    "open_interest_usd": 191204.123838,
+    "price_usd": 0.001158,
+    "volume_24h_usd": 65459.442786,
+    "open_interest_base": 169377144.0,
+    "open_interest_usd": 196138.73275199998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6087,10 +6087,10 @@
     "market_type": "CROSS",
     "symbol_raw": "RUNE-USD",
     "leverage_max": 5,
-    "price_usd": 0.52695,
-    "volume_24h_usd": 834698.4075680004,
-    "open_interest_base": 4635572.4,
-    "open_interest_usd": 2442714.87618,
+    "price_usd": 0.50427,
+    "volume_24h_usd": 615583.7610390002,
+    "open_interest_base": 4689644.2,
+    "open_interest_usd": 2364846.880734,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6098,10 +6098,10 @@
     "market_type": "CROSS",
     "symbol_raw": "S-USD",
     "leverage_max": 5,
-    "price_usd": 0.027275,
-    "volume_24h_usd": 436953.663327,
-    "open_interest_base": 13174480.0,
-    "open_interest_usd": 359333.942,
+    "price_usd": 0.02778,
+    "volume_24h_usd": 343830.412716,
+    "open_interest_base": 12766904.0,
+    "open_interest_usd": 354664.59312,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6109,10 +6109,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SAGA-USD",
     "leverage_max": 3,
-    "price_usd": 0.01327,
-    "volume_24h_usd": 453115.4691160002,
-    "open_interest_base": 108147924.2,
-    "open_interest_usd": 1435122.954134,
+    "price_usd": 0.01297,
+    "volume_24h_usd": 368660.07698,
+    "open_interest_base": 108292987.4,
+    "open_interest_usd": 1404560.046578,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6120,10 +6120,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SAND-USD",
     "leverage_max": 5,
-    "price_usd": 0.032765,
-    "volume_24h_usd": 244921.1244680001,
-    "open_interest_base": 10280500.0,
-    "open_interest_usd": 336840.5825,
+    "price_usd": 0.032392,
+    "volume_24h_usd": 186218.775151,
+    "open_interest_base": 10048230.0,
+    "open_interest_usd": 325482.26616,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6142,10 +6142,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SEI-USD",
     "leverage_max": 5,
-    "price_usd": 0.03411,
-    "volume_24h_usd": 1191339.8310729994,
-    "open_interest_base": 37896498.0,
-    "open_interest_usd": 1292649.54678,
+    "price_usd": 0.033935,
+    "volume_24h_usd": 692328.4614969995,
+    "open_interest_base": 38103748.0,
+    "open_interest_usd": 1293050.68838,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6164,10 +6164,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SKR-USD",
     "leverage_max": 3,
-    "price_usd": 0.008776,
-    "volume_24h_usd": 311264.597345,
-    "open_interest_base": 14084228.0,
-    "open_interest_usd": 123603.18492800002,
+    "price_usd": 0.008694,
+    "volume_24h_usd": 237825.922468,
+    "open_interest_base": 14131768.0,
+    "open_interest_usd": 122861.590992,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6175,10 +6175,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SKY-USD",
     "leverage_max": 3,
-    "price_usd": 0.048215,
-    "volume_24h_usd": 2303357.996597999,
-    "open_interest_base": 83163746.0,
-    "open_interest_usd": 4009740.01339,
+    "price_usd": 0.047587,
+    "volume_24h_usd": 2114247.809290999,
+    "open_interest_base": 79196438.0,
+    "open_interest_usd": 3768720.895106,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6186,10 +6186,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SNX-USD",
     "leverage_max": 3,
-    "price_usd": 0.13575,
-    "volume_24h_usd": 133718.882663,
-    "open_interest_base": 3026970.0,
-    "open_interest_usd": 410911.17750000005,
+    "price_usd": 0.1324,
+    "volume_24h_usd": 109970.343073,
+    "open_interest_base": 3023682.8000000003,
+    "open_interest_usd": 400335.60272,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6197,10 +6197,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SOL-USD",
     "leverage_max": 20,
-    "price_usd": 69.3764,
-    "volume_24h_usd": 799873990.6155797,
-    "open_interest_base": 4251263.060000002,
-    "open_interest_usd": 294937326.55578417,
+    "price_usd": 67.8776,
+    "volume_24h_usd": 532425082.27973974,
+    "open_interest_base": 4205926.360000001,
+    "open_interest_usd": 285488187.0935361,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6208,10 +6208,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SOPH-USD",
     "leverage_max": 3,
-    "price_usd": 0.000814,
-    "volume_24h_usd": 359594.0058410001,
-    "open_interest_base": 334049454.0,
-    "open_interest_usd": 271916.255556,
+    "price_usd": 0.000763,
+    "volume_24h_usd": 360587.4256169999,
+    "open_interest_base": 210539224.0,
+    "open_interest_usd": 160641.427912,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6219,10 +6219,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SPX-USD",
     "leverage_max": 5,
-    "price_usd": 0.26735,
-    "volume_24h_usd": 1085776.289556,
-    "open_interest_base": 7960536.8,
-    "open_interest_usd": 2128249.5134799997,
+    "price_usd": 0.2721,
+    "volume_24h_usd": 930718.4746960007,
+    "open_interest_base": 7986756.8,
+    "open_interest_usd": 2173196.52528,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6230,10 +6230,10 @@
     "market_type": "CROSS",
     "symbol_raw": "STABLE-USD",
     "leverage_max": 3,
-    "price_usd": 0.021606,
-    "volume_24h_usd": 143782.706297,
-    "open_interest_base": 25261510.0,
-    "open_interest_usd": 545800.18506,
+    "price_usd": 0.022786,
+    "volume_24h_usd": 4212115.7532709995,
+    "open_interest_base": 58857026.0,
+    "open_interest_usd": 1341116.194436,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6241,10 +6241,10 @@
     "market_type": "CROSS",
     "symbol_raw": "STBL-USD",
     "leverage_max": 3,
-    "price_usd": 0.018726,
-    "volume_24h_usd": 141286.7825730001,
-    "open_interest_base": 73449088.0,
-    "open_interest_usd": 1375407.621888,
+    "price_usd": 0.018319,
+    "volume_24h_usd": 105016.390031,
+    "open_interest_base": 72660094.0,
+    "open_interest_usd": 1331060.261986,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6274,10 +6274,10 @@
     "market_type": "CROSS",
     "symbol_raw": "STRK-USD",
     "leverage_max": 5,
-    "price_usd": 0.03416,
-    "volume_24h_usd": 105530429.43511899,
-    "open_interest_base": 456389563.39999986,
-    "open_interest_usd": 15590267.485743996,
+    "price_usd": 0.0336,
+    "volume_24h_usd": 100711523.37768112,
+    "open_interest_base": 407166971.8,
+    "open_interest_usd": 13680810.25248,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6285,10 +6285,10 @@
     "market_type": "CROSS",
     "symbol_raw": "STX-USD",
     "leverage_max": 5,
-    "price_usd": 0.2437,
-    "volume_24h_usd": 711297.7044169997,
-    "open_interest_base": 4068474.0,
-    "open_interest_usd": 991487.1138,
+    "price_usd": 0.23425,
+    "volume_24h_usd": 566824.9319340001,
+    "open_interest_base": 4659722.2,
+    "open_interest_usd": 1091539.9253500002,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6296,10 +6296,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SUI-USD",
     "leverage_max": 10,
-    "price_usd": 0.65711,
-    "volume_24h_usd": 20557066.388855007,
-    "open_interest_base": 27963556.400000002,
-    "open_interest_usd": 18375132.546004,
+    "price_usd": 0.6413,
+    "volume_24h_usd": 13831197.793695001,
+    "open_interest_base": 26301901.999999993,
+    "open_interest_usd": 16867409.752599996,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6307,10 +6307,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SUPER-USD",
     "leverage_max": 3,
-    "price_usd": 0.1074,
-    "volume_24h_usd": 217701.4431,
-    "open_interest_base": 3263074.0,
-    "open_interest_usd": 350454.14759999997,
+    "price_usd": 0.10436,
+    "volume_24h_usd": 234122.50976,
+    "open_interest_base": 2325542.0,
+    "open_interest_usd": 242693.56311999998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6318,10 +6318,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SUSHI-USD",
     "leverage_max": 3,
-    "price_usd": 0.15025,
-    "volume_24h_usd": 234484.4013890001,
-    "open_interest_base": 1284590.5999999999,
-    "open_interest_usd": 193009.73764999997,
+    "price_usd": 0.1523,
+    "volume_24h_usd": 204787.1725930001,
+    "open_interest_base": 1275194.8,
+    "open_interest_usd": 194212.16804,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6329,10 +6329,10 @@
     "market_type": "CROSS",
     "symbol_raw": "SYRUP-USD",
     "leverage_max": 3,
-    "price_usd": 0.0738,
-    "volume_24h_usd": 251662.345561,
-    "open_interest_base": 34186350.0,
-    "open_interest_usd": 2522952.6300000004,
+    "price_usd": 0.0716,
+    "volume_24h_usd": 222342.6200119999,
+    "open_interest_base": 33793590.0,
+    "open_interest_usd": 2419621.0439999998,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6340,10 +6340,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TAO-USD",
     "leverage_max": 5,
-    "price_usd": 176.67,
-    "volume_24h_usd": 9327471.565210002,
-    "open_interest_base": 91074.756,
-    "open_interest_usd": 16090177.142519997,
+    "price_usd": 170.69,
+    "volume_24h_usd": 6152708.862140001,
+    "open_interest_base": 90346.104,
+    "open_interest_usd": 15421176.49176,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6351,10 +6351,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TIA-USD",
     "leverage_max": 5,
-    "price_usd": 0.30655,
-    "volume_24h_usd": 1579392.3557159994,
-    "open_interest_base": 9733749.400000002,
-    "open_interest_usd": 2983880.8785700006,
+    "price_usd": 0.29955,
+    "volume_24h_usd": 1157148.7006930006,
+    "open_interest_base": 9575254.4,
+    "open_interest_usd": 2868267.45552,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6362,10 +6362,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TNSR-USD",
     "leverage_max": 3,
-    "price_usd": 0.01799,
-    "volume_24h_usd": 26397.687128,
-    "open_interest_base": 2165793.6,
-    "open_interest_usd": 38962.626864,
+    "price_usd": 0.01753,
+    "volume_24h_usd": 17791.440725,
+    "open_interest_base": 2120719.2,
+    "open_interest_usd": 37176.207576,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6384,10 +6384,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TRB-USD",
     "leverage_max": 3,
-    "price_usd": 12.62,
-    "volume_24h_usd": 86938.0197199999,
-    "open_interest_base": 25986.72,
-    "open_interest_usd": 327952.4064,
+    "price_usd": 12.6,
+    "volume_24h_usd": 76332.53573,
+    "open_interest_base": 25511.94,
+    "open_interest_usd": 321450.44399999996,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6395,10 +6395,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TRUMP-USD",
     "leverage_max": 10,
-    "price_usd": 0.8185,
-    "volume_24h_usd": 35991061.836953014,
-    "open_interest_base": 13974210.999999996,
-    "open_interest_usd": 11437891.703499997,
+    "price_usd": 0.823,
+    "volume_24h_usd": 32382294.469257995,
+    "open_interest_base": 13606202.800000003,
+    "open_interest_usd": 11197904.904400002,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6406,10 +6406,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TRX-USD",
     "leverage_max": 10,
-    "price_usd": 0.282911,
-    "volume_24h_usd": 3732335.4498000005,
-    "open_interest_base": 33558964.0,
-    "open_interest_usd": 9494200.064204,
+    "price_usd": 0.280912,
+    "volume_24h_usd": 4048360.1337400014,
+    "open_interest_base": 33595616.0,
+    "open_interest_usd": 9437411.681792,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6428,10 +6428,10 @@
     "market_type": "CROSS",
     "symbol_raw": "TURBO-USD",
     "leverage_max": 3,
-    "price_usd": 0.000548,
-    "volume_24h_usd": 103028.309253,
-    "open_interest_base": 233482562.0,
-    "open_interest_usd": 127948.443976,
+    "price_usd": 0.000544,
+    "volume_24h_usd": 71397.416084,
+    "open_interest_base": 237698332.0,
+    "open_interest_usd": 129307.892608,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6439,10 +6439,10 @@
     "market_type": "CROSS",
     "symbol_raw": "UMA-USD",
     "leverage_max": 3,
-    "price_usd": 0.22065,
-    "volume_24h_usd": 52849.842687,
-    "open_interest_base": 499088.2,
-    "open_interest_usd": 110123.81133000001,
+    "price_usd": 0.218,
+    "volume_24h_usd": 39957.333141,
+    "open_interest_base": 504248.6,
+    "open_interest_usd": 109926.1948,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6450,10 +6450,10 @@
     "market_type": "CROSS",
     "symbol_raw": "UNI-USD",
     "leverage_max": 10,
-    "price_usd": 4.55197,
-    "volume_24h_usd": 19597222.157569975,
-    "open_interest_base": 3930385.0000000005,
-    "open_interest_usd": 17890994.608450003,
+    "price_usd": 4.307,
+    "volume_24h_usd": 16239144.906010006,
+    "open_interest_base": 3717327.599999999,
+    "open_interest_usd": 16010529.973199997,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6472,10 +6472,10 @@
     "market_type": "CROSS",
     "symbol_raw": "USELESS-USD",
     "leverage_max": 3,
-    "price_usd": 0.084032,
-    "volume_24h_usd": 5241013.537919,
-    "open_interest_base": 40412112.0,
-    "open_interest_usd": 3395910.595584,
+    "price_usd": 0.082349,
+    "volume_24h_usd": 2605936.6219459996,
+    "open_interest_base": 40498670.0,
+    "open_interest_usd": 3335024.9758300004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6494,10 +6494,10 @@
     "market_type": "CROSS",
     "symbol_raw": "USUAL-USD",
     "leverage_max": 3,
-    "price_usd": 0.01006,
-    "volume_24h_usd": 588988.7053500001,
-    "open_interest_base": 48079969.0,
-    "open_interest_usd": 483684.48814,
+    "price_usd": 0.00987,
+    "volume_24h_usd": 486880.7525729998,
+    "open_interest_base": 57056859.6,
+    "open_interest_usd": 563151.2042520001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6516,10 +6516,10 @@
     "market_type": "CROSS",
     "symbol_raw": "VIRTUAL-USD",
     "leverage_max": 5,
-    "price_usd": 0.33645,
-    "volume_24h_usd": 2048178.0627359997,
-    "open_interest_base": 4579444.8,
-    "open_interest_usd": 1540754.2029600001,
+    "price_usd": 0.32395,
+    "volume_24h_usd": 1751646.9071870001,
+    "open_interest_base": 4561603.2,
+    "open_interest_usd": 1477731.3566400001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6527,10 +6527,10 @@
     "market_type": "CROSS",
     "symbol_raw": "VVV-USD",
     "leverage_max": 3,
-    "price_usd": 22.492,
-    "volume_24h_usd": 22474641.97208,
-    "open_interest_base": 2232319.9200000004,
-    "open_interest_usd": 50209339.64064001,
+    "price_usd": 22.0566,
+    "volume_24h_usd": 15954064.54607001,
+    "open_interest_base": 2226024.8600000003,
+    "open_interest_usd": 49098539.927076004,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6538,10 +6538,10 @@
     "market_type": "CROSS",
     "symbol_raw": "W-USD",
     "leverage_max": 5,
-    "price_usd": 0.00885,
-    "volume_24h_usd": 743256.1965960001,
-    "open_interest_base": 139662762.0,
-    "open_interest_usd": 1236015.4437,
+    "price_usd": 0.00879,
+    "volume_24h_usd": 614864.5727250001,
+    "open_interest_base": 138110707.4,
+    "open_interest_usd": 1213993.118046,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6549,10 +6549,10 @@
     "market_type": "CROSS",
     "symbol_raw": "WCT-USD",
     "leverage_max": 3,
-    "price_usd": 0.027057,
-    "volume_24h_usd": 90278.012168,
-    "open_interest_base": 5517838.0,
-    "open_interest_usd": 149296.142766,
+    "price_usd": 0.026874,
+    "volume_24h_usd": 55102.488262,
+    "open_interest_base": 5305566.0,
+    "open_interest_usd": 142581.780684,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6560,10 +6560,10 @@
     "market_type": "CROSS",
     "symbol_raw": "WIF-USD",
     "leverage_max": 5,
-    "price_usd": 0.137,
-    "volume_24h_usd": 1329860.1779299998,
-    "open_interest_base": 14701480.0,
-    "open_interest_usd": 2014102.7600000002,
+    "price_usd": 0.13855,
+    "volume_24h_usd": 1445648.7765600001,
+    "open_interest_base": 15470550.0,
+    "open_interest_usd": 2143444.7025,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6571,10 +6571,10 @@
     "market_type": "CROSS",
     "symbol_raw": "WLD-USD",
     "leverage_max": 10,
-    "price_usd": 0.23621,
-    "volume_24h_usd": 9476983.74214,
-    "open_interest_base": 76548404.0,
-    "open_interest_usd": 18081498.50884,
+    "price_usd": 0.22937,
+    "volume_24h_usd": 6894234.378715999,
+    "open_interest_base": 77679996.79999998,
+    "open_interest_usd": 17817460.866015997,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6582,10 +6582,10 @@
     "market_type": "CROSS",
     "symbol_raw": "WLFI-USD",
     "leverage_max": 5,
-    "price_usd": 0.01106,
-    "volume_24h_usd": 7216207.893499004,
-    "open_interest_base": 548062220.0,
-    "open_interest_usd": 6061568.1532000005,
+    "price_usd": 0.01033,
+    "volume_24h_usd": 7504849.534094001,
+    "open_interest_base": 521421928.0,
+    "open_interest_usd": 5386288.516240001,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6593,10 +6593,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XAI-USD",
     "leverage_max": 3,
-    "price_usd": 0.00507,
-    "volume_24h_usd": 33977.874065,
-    "open_interest_base": 32367501.2,
-    "open_interest_usd": 164103.231084,
+    "price_usd": 0.005,
+    "volume_24h_usd": 27864.792189,
+    "open_interest_base": 31984018.6,
+    "open_interest_usd": 159920.09300000002,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6604,10 +6604,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XLM-USD",
     "leverage_max": 5,
-    "price_usd": 0.1176,
-    "volume_24h_usd": 6246821.51993,
-    "open_interest_base": 37394960.0,
-    "open_interest_usd": 4397647.296,
+    "price_usd": 0.11319,
+    "volume_24h_usd": 4630073.088289998,
+    "open_interest_base": 37243066.0,
+    "open_interest_usd": 4215542.64054,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6615,10 +6615,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XMR-USD",
     "leverage_max": 5,
-    "price_usd": 358.797,
-    "volume_24h_usd": 60310602.55366001,
-    "open_interest_base": 116062.626,
-    "open_interest_usd": 41642922.020922005,
+    "price_usd": 338.62,
+    "volume_24h_usd": 55171969.39266993,
+    "open_interest_base": 113414.4179999999,
+    "open_interest_usd": 38404390.22315997,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6626,10 +6626,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XPL-USD",
     "leverage_max": 10,
-    "price_usd": 0.04583,
-    "volume_24h_usd": 9525725.994452003,
-    "open_interest_base": 483177710.0,
-    "open_interest_usd": 22144034.449300002,
+    "price_usd": 0.046605,
+    "volume_24h_usd": 9750842.277793009,
+    "open_interest_base": 515471094.0,
+    "open_interest_usd": 24023530.33587,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6637,10 +6637,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XRP-USD",
     "leverage_max": 20,
-    "price_usd": 0.86385,
-    "volume_24h_usd": 104245642.56611003,
-    "open_interest_base": 71429006.0,
-    "open_interest_usd": 61703946.8331,
+    "price_usd": 0.82405,
+    "volume_24h_usd": 95972975.13066997,
+    "open_interest_base": 73341012.0,
+    "open_interest_usd": 60436660.938599996,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6648,10 +6648,10 @@
     "market_type": "CROSS",
     "symbol_raw": "XTEN-USD",
     "leverage_max": 3,
-    "price_usd": 0.1297,
-    "volume_24h_usd": 4686041.33163,
-    "open_interest_base": 47469006.0,
-    "open_interest_usd": 6156730.0782,
+    "price_usd": 0.1258,
+    "volume_24h_usd": 3536386.243589998,
+    "open_interest_base": 48888986.0,
+    "open_interest_usd": 6150234.4388,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6659,10 +6659,10 @@
     "market_type": "CROSS",
     "symbol_raw": "YGG-USD",
     "leverage_max": 3,
-    "price_usd": 0.02109,
-    "volume_24h_usd": 129200.2252300001,
-    "open_interest_base": 14332874.0,
-    "open_interest_usd": 302280.31266,
+    "price_usd": 0.02077,
+    "volume_24h_usd": 65738.397451,
+    "open_interest_base": 14308736.0,
+    "open_interest_usd": 297192.44672,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6681,10 +6681,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ZEC-USD",
     "leverage_max": 10,
-    "price_usd": 953.6425,
-    "volume_24h_usd": 1372093914.4383004,
-    "open_interest_base": 355731.3600000002,
-    "open_interest_usd": 339240543.47880024,
+    "price_usd": 941.38,
+    "volume_24h_usd": 1353817116.8630912,
+    "open_interest_base": 336856.96,
+    "open_interest_usd": 317110405.0048,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6692,10 +6692,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ZEN-USD",
     "leverage_max": 5,
-    "price_usd": 3.757,
-    "volume_24h_usd": 294922.2621060001,
-    "open_interest_base": 61938.64,
-    "open_interest_usd": 232703.47048000002,
+    "price_usd": 3.6733,
+    "volume_24h_usd": 257757.1693179999,
+    "open_interest_base": 62407.46,
+    "open_interest_usd": 229241.322818,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6714,10 +6714,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ZETA-USD",
     "leverage_max": 3,
-    "price_usd": 0.02672,
-    "volume_24h_usd": 213331.1227560001,
-    "open_interest_base": 18254546.799999997,
-    "open_interest_usd": 487761.4904959999,
+    "price_usd": 0.02622,
+    "volume_24h_usd": 98346.543073,
+    "open_interest_base": 17818547.2,
+    "open_interest_usd": 467202.307584,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6725,10 +6725,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ZK-USD",
     "leverage_max": 5,
-    "price_usd": 0.006268,
-    "volume_24h_usd": 1027013.6213059998,
-    "open_interest_base": 153064274.0,
-    "open_interest_usd": 959406.869432,
+    "price_usd": 0.005623,
+    "volume_24h_usd": 1556149.0667440002,
+    "open_interest_base": 97468678.0,
+    "open_interest_usd": 548066.376394,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6736,10 +6736,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ZORA-USD",
     "leverage_max": 3,
-    "price_usd": 0.003947,
-    "volume_24h_usd": 308982.4038030001,
-    "open_interest_base": 85607842.0,
-    "open_interest_usd": 337894.152374,
+    "price_usd": 0.003839,
+    "volume_24h_usd": 284178.423813,
+    "open_interest_base": 85193934.0,
+    "open_interest_usd": 327059.512626,
     "daily_snapshot": "2026-12-04"
   },
   {
@@ -6747,10 +6747,10 @@
     "market_type": "CROSS",
     "symbol_raw": "ZRO-USD",
     "leverage_max": 5,
-    "price_usd": 0.91022,
-    "volume_24h_usd": 10318862.146854997,
-    "open_interest_base": 30828986.200000007,
-    "open_interest_usd": 28061159.81896401,
+    "price_usd": 0.88115,
+    "volume_24h_usd": 3928479.9406350013,
+    "open_interest_base": 30792252.4,
+    "open_interest_usd": 27132593.20226,
     "daily_snapshot": "2026-12-04"
   }
 ]
