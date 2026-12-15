@@ -4,33 +4,33 @@
     "market_type": "CROSS",
     "symbol_raw": "BTC-USD",
     "leverage_max": 40,
-    "price_usd": 47140.2,
-    "volume_24h_usd": 2226408781.2217894,
-    "open_interest_base": 44954.11942,
-    "open_interest_usd": 2119146180.282684,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 45549.0,
+    "volume_24h_usd": 4244826156.842865,
+    "open_interest_base": 45314.78608,
+    "open_interest_usd": 2064043191.15792,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ETH-USD",
     "leverage_max": 25,
-    "price_usd": 1468.8,
-    "volume_24h_usd": 621271296.9106992,
-    "open_interest_base": 777295.6909999994,
-    "open_interest_usd": 1141691910.940799,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 1393.1,
+    "volume_24h_usd": 1093056639.1574109,
+    "open_interest_base": 763434.5051999999,
+    "open_interest_usd": 1063540609.1941198,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ATOM-USD",
     "leverage_max": 5,
-    "price_usd": 0.988,
-    "volume_24h_usd": 427127.2485440001,
-    "open_interest_base": 2508395.0,
-    "open_interest_usd": 2478294.26,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.937,
+    "volume_24h_usd": 655081.2669380002,
+    "open_interest_base": 2457839.24,
+    "open_interest_usd": 2302995.3678800003,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -41,183 +41,183 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "DYDX-USD",
     "leverage_max": 5,
-    "price_usd": 0.05603,
-    "volume_24h_usd": 51968.812902,
-    "open_interest_base": 16061653.0,
-    "open_interest_usd": 899934.4175900001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.05361,
+    "volume_24h_usd": 72934.10074,
+    "open_interest_base": 16004611.399999999,
+    "open_interest_usd": 858007.2171539998,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SOL-USD",
     "leverage_max": 20,
-    "price_usd": 57.81,
-    "volume_24h_usd": 92253380.70980002,
-    "open_interest_base": 4542239.2399999965,
-    "open_interest_usd": 262586850.4643998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 55.955,
+    "volume_24h_usd": 235182062.60787004,
+    "open_interest_base": 4434183.24,
+    "open_interest_usd": 248114723.1942,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "AVAX-USD",
     "leverage_max": 10,
-    "price_usd": 5.7562,
-    "volume_24h_usd": 1554246.0430389994,
-    "open_interest_base": 1405728.16,
-    "open_interest_usd": 8091652.434591999,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 5.5585,
+    "volume_24h_usd": 2944472.835483,
+    "open_interest_base": 1464709.44,
+    "open_interest_usd": 8141587.42224,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BNB-USD",
     "leverage_max": 10,
-    "price_usd": 448.71,
-    "volume_24h_usd": 3642448.4007799984,
-    "open_interest_base": 39356.756,
-    "open_interest_usd": 17659769.98476,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 432.272,
+    "volume_24h_usd": 19367654.21862001,
+    "open_interest_base": 40970.942,
+    "open_interest_usd": 17710591.040224,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "APE-USD",
     "leverage_max": 5,
-    "price_usd": 0.04755,
-    "volume_24h_usd": 783025.9335760004,
-    "open_interest_base": 22993671.799999997,
-    "open_interest_usd": 1093349.0940899998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.04547,
+    "volume_24h_usd": 1264587.733846,
+    "open_interest_base": 21060332.2,
+    "open_interest_usd": 957613.3051339999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "OP-USD",
     "leverage_max": 5,
-    "price_usd": 0.06282,
-    "volume_24h_usd": 567164.7398350001,
-    "open_interest_base": 20635067.2,
-    "open_interest_usd": 1296294.921504,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.06075,
+    "volume_24h_usd": 834803.549488,
+    "open_interest_base": 20838213.0,
+    "open_interest_usd": 1265921.43975,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "LTC-USD",
     "leverage_max": 10,
-    "price_usd": 39.799,
-    "volume_24h_usd": 4298508.638160001,
-    "open_interest_base": 252968.16,
-    "open_interest_usd": 10067879.79984,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 38.87,
+    "volume_24h_usd": 9165413.563720005,
+    "open_interest_base": 261374.76,
+    "open_interest_usd": 10159636.9212,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ARB-USD",
     "leverage_max": 10,
-    "price_usd": 0.10249,
-    "volume_24h_usd": 1065540.5421059995,
-    "open_interest_base": 52090954.20000001,
-    "open_interest_usd": 5338801.895958001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.10007,
+    "volume_24h_usd": 2371477.376283,
+    "open_interest_base": 51412597.99999999,
+    "open_interest_usd": 5144858.68186,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "DOGE-USD",
     "leverage_max": 10,
-    "price_usd": 0.047655,
-    "volume_24h_usd": 5504196.038543002,
-    "open_interest_base": 374618388.0,
-    "open_interest_usd": 17852439.28014,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.04535,
+    "volume_24h_usd": 51666319.97306099,
+    "open_interest_base": 444729130.0,
+    "open_interest_usd": 20168466.0455,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "INJ-USD",
     "leverage_max": 5,
-    "price_usd": 4.80777,
-    "volume_24h_usd": 1302173.1897199997,
-    "open_interest_base": 459748.8,
-    "open_interest_usd": 2210366.488176,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 4.779,
+    "volume_24h_usd": 2258202.1522399997,
+    "open_interest_base": 485135.0,
+    "open_interest_usd": 2318460.165,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SUI-USD",
     "leverage_max": 10,
-    "price_usd": 0.5805,
-    "volume_24h_usd": 1399673.452014,
-    "open_interest_base": 22181203.599999994,
-    "open_interest_usd": 12876188.689799996,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.54715,
+    "volume_24h_usd": 5136933.152250001,
+    "open_interest_base": 22518441.8,
+    "open_interest_usd": 12320965.43087,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "KPEPE-USD",
     "leverage_max": 10,
-    "price_usd": 0.003604,
-    "volume_24h_usd": 3505802.215650001,
-    "open_interest_base": 4120955204.0,
-    "open_interest_usd": 14851922.555216,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.003524,
+    "volume_24h_usd": 7859842.312682996,
+    "open_interest_base": 3779039620.0,
+    "open_interest_usd": 13317335.620879998,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "CRV-USD",
     "leverage_max": 10,
-    "price_usd": 0.12416,
-    "volume_24h_usd": 1318705.2458640009,
-    "open_interest_base": 21961676.60000001,
-    "open_interest_usd": 2726761.766656001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.12132,
+    "volume_24h_usd": 2738678.8141179997,
+    "open_interest_base": 23171593.599999998,
+    "open_interest_usd": 2811177.735552,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "LDO-USD",
     "leverage_max": 5,
-    "price_usd": 0.19,
-    "volume_24h_usd": 232707.3752030001,
-    "open_interest_base": 21385505.2,
-    "open_interest_usd": 4063245.988,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.185,
+    "volume_24h_usd": 355694.4036289999,
+    "open_interest_base": 21692715.8,
+    "open_interest_usd": 4013152.423,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "LINK-USD",
     "leverage_max": 10,
-    "price_usd": 7.2445,
-    "volume_24h_usd": 2003405.94265,
-    "open_interest_base": 2871537.9999999995,
-    "open_interest_usd": 20802857.040999997,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 6.96099,
+    "volume_24h_usd": 5051291.923949999,
+    "open_interest_base": 2820782.7999999993,
+    "open_interest_usd": 19635440.862971995,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "STX-USD",
     "leverage_max": 5,
-    "price_usd": 0.1956,
-    "volume_24h_usd": 200725.581197,
-    "open_interest_base": 6539664.0,
-    "open_interest_usd": 1279158.2784,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.18725,
+    "volume_24h_usd": 316677.4157080001,
+    "open_interest_base": 7076798.399999999,
+    "open_interest_usd": 1325130.5003999998,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -228,18 +228,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "CFX-USD",
     "leverage_max": 5,
-    "price_usd": 0.02795,
-    "volume_24h_usd": 2697457.8130349996,
-    "open_interest_base": 32813554.0,
-    "open_interest_usd": 917138.8343,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.02812,
+    "volume_24h_usd": 1314096.9774069993,
+    "open_interest_base": 39421392.0,
+    "open_interest_usd": 1108529.54304,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -250,84 +250,84 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "GMX-USD",
     "leverage_max": 3,
-    "price_usd": 6.76,
-    "volume_24h_usd": 3757867.0703589995,
-    "open_interest_base": 93260.6,
-    "open_interest_usd": 630441.6560000001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 6.38,
+    "volume_24h_usd": 3826735.8975099972,
+    "open_interest_base": 93045.04,
+    "open_interest_usd": 593627.3552,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SNX-USD",
     "leverage_max": 3,
-    "price_usd": 0.1129,
-    "volume_24h_usd": 90790.379631,
-    "open_interest_base": 3109981.0,
-    "open_interest_usd": 351116.8549,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.10683,
+    "volume_24h_usd": 58579.201167,
+    "open_interest_base": 3214993.8000000003,
+    "open_interest_usd": 343457.787654,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "XRP-USD",
     "leverage_max": 20,
-    "price_usd": 0.77757,
-    "volume_24h_usd": 16699415.81857,
-    "open_interest_base": 90195236.0,
-    "open_interest_usd": 70133109.65652,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.75215,
+    "volume_24h_usd": 105026207.35207997,
+    "open_interest_base": 104177628.0,
+    "open_interest_usd": 78357202.9002,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BCH-USD",
     "leverage_max": 10,
-    "price_usd": 185.378,
-    "volume_24h_usd": 503090.92794,
-    "open_interest_base": 19197.454,
-    "open_interest_usd": 3558785.627612,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 180.42,
+    "volume_24h_usd": 1756148.8194500005,
+    "open_interest_base": 17621.424,
+    "open_interest_usd": 3179257.3180799996,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "APT-USD",
     "leverage_max": 10,
-    "price_usd": 0.3358,
-    "volume_24h_usd": 560581.3315569999,
-    "open_interest_base": 5622481.4,
-    "open_interest_usd": 1888029.25412,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.3294,
+    "volume_24h_usd": 772311.5413339997,
+    "open_interest_base": 5794701.299999999,
+    "open_interest_usd": 1908774.6082199998,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "AAVE-USD",
     "leverage_max": 10,
-    "price_usd": 89.114,
-    "volume_24h_usd": 4415055.787410002,
-    "open_interest_base": 403124.8599999999,
-    "open_interest_usd": 35924068.77404,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 87.917,
+    "volume_24h_usd": 6498600.409219999,
+    "open_interest_base": 394754.56,
+    "open_interest_usd": 34705636.65152,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "COMP-USD",
     "leverage_max": 5,
-    "price_usd": 11.0912,
-    "volume_24h_usd": 255100.91652,
-    "open_interest_base": 106071.0,
-    "open_interest_usd": 1176454.6752000002,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 10.695,
+    "volume_24h_usd": 284214.42276,
+    "open_interest_base": 102550.16,
+    "open_interest_usd": 1096773.9612,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -338,18 +338,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "WLD-USD",
     "leverage_max": 10,
-    "price_usd": 0.20955,
-    "volume_24h_usd": 2579737.567824999,
-    "open_interest_base": 99715349.39999999,
-    "open_interest_usd": 20895351.466769997,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.1958,
+    "volume_24h_usd": 5954405.949038999,
+    "open_interest_base": 99055477.0,
+    "open_interest_usd": 19395062.3966,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -360,7 +360,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -371,7 +371,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -382,7 +382,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -393,73 +393,73 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "YGG-USD",
     "leverage_max": 3,
-    "price_usd": 0.018355,
-    "volume_24h_usd": 30356.056227,
-    "open_interest_base": 11953230.0,
-    "open_interest_usd": 219401.53665,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.018222,
+    "volume_24h_usd": 39257.687108,
+    "open_interest_base": 12045336.0,
+    "open_interest_usd": 219490.112592,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "TRX-USD",
     "leverage_max": 10,
-    "price_usd": 0.27885,
-    "volume_24h_usd": 1495071.2807899998,
-    "open_interest_base": 27432644.0,
-    "open_interest_usd": 7649592.779399999,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.277807,
+    "volume_24h_usd": 1820414.1899599996,
+    "open_interest_base": 29009734.0,
+    "open_interest_usd": 8059107.173338001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "KSHIB-USD",
     "leverage_max": 10,
-    "price_usd": 0.003264,
-    "volume_24h_usd": 448871.3133730001,
-    "open_interest_base": 553129584.0,
-    "open_interest_usd": 1805414.962176,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.003167,
+    "volume_24h_usd": 556132.4291179997,
+    "open_interest_base": 520900164.0,
+    "open_interest_usd": 1649690.819388,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "UNI-USD",
     "leverage_max": 10,
-    "price_usd": 4.017,
-    "volume_24h_usd": 4556903.997790003,
-    "open_interest_base": 4342470.200000001,
-    "open_interest_usd": 17443702.793400005,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 3.90042,
+    "volume_24h_usd": 7113454.507329997,
+    "open_interest_base": 3875261.1999999993,
+    "open_interest_usd": 15115146.289703997,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SEI-USD",
     "leverage_max": 5,
-    "price_usd": 0.029941,
-    "volume_24h_usd": 220133.9637520001,
-    "open_interest_base": 37301874.0,
-    "open_interest_usd": 1116855.409434,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.029039,
+    "volume_24h_usd": 324992.1372419999,
+    "open_interest_base": 37429496.0,
+    "open_interest_usd": 1086915.134344,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "RUNE-USD",
     "leverage_max": 5,
-    "price_usd": 0.43215,
-    "volume_24h_usd": 328445.5517299999,
-    "open_interest_base": 4242173.0,
-    "open_interest_usd": 1833255.06195,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.41145,
+    "volume_24h_usd": 235343.653614,
+    "open_interest_base": 4179724.2,
+    "open_interest_usd": 1719747.52209,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -470,7 +470,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -481,7 +481,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -492,7 +492,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -503,18 +503,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ZRO-USD",
     "leverage_max": 5,
-    "price_usd": 0.63525,
-    "volume_24h_usd": 1269019.048006,
-    "open_interest_base": 24123531.0,
-    "open_interest_usd": 15324473.06775,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.63485,
+    "volume_24h_usd": 3266197.689798999,
+    "open_interest_base": 22928269.000000004,
+    "open_interest_usd": 14556011.574650003,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -525,40 +525,40 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "DOT-USD",
     "leverage_max": 10,
-    "price_usd": 0.5606,
-    "volume_24h_usd": 1371239.2174630004,
-    "open_interest_base": 7332119.199999999,
-    "open_interest_usd": 4110386.0235199993,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.55788,
+    "volume_24h_usd": 1469787.7881260014,
+    "open_interest_base": 7169784.599999999,
+    "open_interest_usd": 3999879.4326479994,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BANANA-USD",
     "leverage_max": 3,
-    "price_usd": 2.3365,
-    "volume_24h_usd": 19209.32409,
-    "open_interest_base": 42635.2,
-    "open_interest_usd": 99617.1448,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 2.2458,
+    "volume_24h_usd": 27127.98426,
+    "open_interest_base": 45379.8,
+    "open_interest_usd": 101913.95484,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "TRB-USD",
     "leverage_max": 3,
-    "price_usd": 12.08,
-    "volume_24h_usd": 32256.2037,
-    "open_interest_base": 24531.42,
-    "open_interest_usd": 296339.5536,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 11.74,
+    "volume_24h_usd": 34020.58919,
+    "open_interest_base": 24744.1,
+    "open_interest_usd": 290495.734,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -569,7 +569,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -580,7 +580,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -591,7 +591,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -602,7 +602,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -613,7 +613,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -624,7 +624,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -635,7 +635,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -646,29 +646,29 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BIGTIME-USD",
     "leverage_max": 3,
-    "price_usd": 0.003957,
-    "volume_24h_usd": 79471.914934,
-    "open_interest_base": 72958640.0,
-    "open_interest_usd": 288697.33848,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.004089,
+    "volume_24h_usd": 357212.3818330001,
+    "open_interest_base": 97249770.0,
+    "open_interest_usd": 397654.30952999997,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "KAS-USD",
     "leverage_max": 3,
-    "price_usd": 0.023606,
-    "volume_24h_usd": 558899.6509640001,
-    "open_interest_base": 80505630.0,
-    "open_interest_usd": 1900415.90178,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.022036,
+    "volume_24h_usd": 1389271.6732029994,
+    "open_interest_base": 52952224.0,
+    "open_interest_usd": 1166855.208064,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -679,51 +679,51 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BLUR-USD",
     "leverage_max": 3,
-    "price_usd": 0.00322,
-    "volume_24h_usd": 68646.049624,
-    "open_interest_base": 241792140.0,
-    "open_interest_usd": 778570.6908000001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.00309,
+    "volume_24h_usd": 92412.691037,
+    "open_interest_base": 237382430.0,
+    "open_interest_usd": 733511.7087,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "TIA-USD",
     "leverage_max": 5,
-    "price_usd": 0.24195,
-    "volume_24h_usd": 606732.403065,
-    "open_interest_base": 12100575.4,
-    "open_interest_usd": 2927734.21803,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.2324,
+    "volume_24h_usd": 773557.7435689999,
+    "open_interest_base": 12091382.600000001,
+    "open_interest_usd": 2810037.31624,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BSV-USD",
     "leverage_max": 3,
-    "price_usd": 13.915,
-    "volume_24h_usd": 2514170.8966099997,
-    "open_interest_base": 54202.0,
-    "open_interest_usd": 754220.83,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 14.217,
+    "volume_24h_usd": 2815037.48484,
+    "open_interest_base": 53845.84,
+    "open_interest_usd": 765526.30728,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ADA-USD",
     "leverage_max": 10,
-    "price_usd": 0.12375,
-    "volume_24h_usd": 4320175.538270001,
-    "open_interest_base": 147667278.0,
-    "open_interest_usd": 18273825.6525,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.12175,
+    "volume_24h_usd": 7193221.109129999,
+    "open_interest_base": 149437500.0,
+    "open_interest_usd": 18194015.625,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -734,51 +734,51 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MINA-USD",
     "leverage_max": 3,
-    "price_usd": 0.03732,
-    "volume_24h_usd": 101001.483861,
-    "open_interest_base": 21292702.0,
-    "open_interest_usd": 794643.63864,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.034925,
+    "volume_24h_usd": 135335.018318,
+    "open_interest_base": 20357144.0,
+    "open_interest_usd": 710973.2542,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "POLYX-USD",
     "leverage_max": 3,
-    "price_usd": 0.021493,
-    "volume_24h_usd": 39423.463458,
-    "open_interest_base": 2606838.0,
-    "open_interest_usd": 56028.769134,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.020503,
+    "volume_24h_usd": 49017.851906,
+    "open_interest_base": 2593986.0,
+    "open_interest_usd": 53184.494958,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "GAS-USD",
     "leverage_max": 3,
-    "price_usd": 0.8569,
-    "volume_24h_usd": 19942.383531,
-    "open_interest_base": 195973.2,
-    "open_interest_usd": 167929.43508,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.81701,
+    "volume_24h_usd": 55134.876926,
+    "open_interest_base": 205095.4,
+    "open_interest_usd": 167564.992754,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PENDLE-USD",
     "leverage_max": 5,
-    "price_usd": 0.964478,
-    "volume_24h_usd": 300513.1579299999,
-    "open_interest_base": 3691636.0,
-    "open_interest_usd": 3560501.706008,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.8871,
+    "volume_24h_usd": 719939.6314800002,
+    "open_interest_base": 3937216.0,
+    "open_interest_usd": 3492704.3136,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -789,18 +789,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "FET-USD",
     "leverage_max": 5,
-    "price_usd": 0.086705,
-    "volume_24h_usd": 1729736.408202,
-    "open_interest_base": 30183648.0,
-    "open_interest_usd": 2617073.19984,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.08405,
+    "volume_24h_usd": 3021288.7411669986,
+    "open_interest_base": 29039534.0,
+    "open_interest_usd": 2440772.8327,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -811,40 +811,40 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "NEAR-USD",
     "leverage_max": 10,
-    "price_usd": 2.4845,
-    "volume_24h_usd": 14223662.485850003,
-    "open_interest_base": 28521727.80000001,
-    "open_interest_usd": 70862232.71910003,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 2.3285,
+    "volume_24h_usd": 81037292.21523999,
+    "open_interest_base": 27244790.600000005,
+    "open_interest_usd": 63439494.91210001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MEME-USD",
     "leverage_max": 3,
-    "price_usd": 0.000321,
-    "volume_24h_usd": 130340.01523,
-    "open_interest_base": 2348715944.0,
-    "open_interest_usd": 753937.818024,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.000378,
+    "volume_24h_usd": 4340666.4809019985,
+    "open_interest_base": 3651568044.0,
+    "open_interest_usd": 1380292.7206320001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ORDI-USD",
     "leverage_max": 3,
-    "price_usd": 2.1003,
-    "volume_24h_usd": 17492.27358,
-    "open_interest_base": 76361.0,
-    "open_interest_usd": 160381.0083,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 1.976,
+    "volume_24h_usd": 37552.483976,
+    "open_interest_base": 78942.58,
+    "open_interest_usd": 155990.53808,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -855,62 +855,62 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "NEO-USD",
     "leverage_max": 5,
-    "price_usd": 1.334,
-    "volume_24h_usd": 19838.215857,
-    "open_interest_base": 202125.72,
-    "open_interest_usd": 269635.71048,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 1.275,
+    "volume_24h_usd": 26560.3387,
+    "open_interest_base": 203672.32,
+    "open_interest_usd": 259682.20799999998,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ZEN-USD",
     "leverage_max": 5,
-    "price_usd": 3.1903,
-    "volume_24h_usd": 47037.191357,
-    "open_interest_base": 74333.2,
-    "open_interest_usd": 237145.20796,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 3.0555,
+    "volume_24h_usd": 141110.7418149999,
+    "open_interest_base": 81648.7,
+    "open_interest_usd": 249477.60285,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "FIL-USD",
     "leverage_max": 5,
-    "price_usd": 0.40377,
-    "volume_24h_usd": 373667.0833289999,
-    "open_interest_base": 5505873.0,
-    "open_interest_usd": 2223106.34121,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.38121,
+    "volume_24h_usd": 423640.334014,
+    "open_interest_base": 5501178.2,
+    "open_interest_usd": 2097104.1416220001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PYTH-USD",
     "leverage_max": 5,
-    "price_usd": 0.04195,
-    "volume_24h_usd": 126158.264968,
-    "open_interest_base": 29897206.0,
-    "open_interest_usd": 1254187.7917,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.040543,
+    "volume_24h_usd": 398243.3876560002,
+    "open_interest_base": 29209416.0,
+    "open_interest_usd": 1184237.352888,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SUSHI-USD",
     "leverage_max": 3,
-    "price_usd": 0.1295,
-    "volume_24h_usd": 57622.566543,
-    "open_interest_base": 1423025.2,
-    "open_interest_usd": 184281.7634,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.125,
+    "volume_24h_usd": 116021.448227,
+    "open_interest_base": 1434727.6,
+    "open_interest_usd": 179340.95,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -921,51 +921,51 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "IMX-USD",
     "leverage_max": 5,
-    "price_usd": 0.07117,
-    "volume_24h_usd": 57100.475489,
-    "open_interest_base": 5740068.4,
-    "open_interest_usd": 408520.668028,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0681,
+    "volume_24h_usd": 107424.035134,
+    "open_interest_base": 5800966.8,
+    "open_interest_usd": 395045.83907999995,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "KBONK-USD",
     "leverage_max": 10,
-    "price_usd": 0.00188,
-    "volume_24h_usd": 635138.64011,
-    "open_interest_base": 762288444.0,
-    "open_interest_usd": 1433102.2747199999,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.001802,
+    "volume_24h_usd": 439041.5086189998,
+    "open_interest_base": 756612826.0,
+    "open_interest_usd": 1363416.312452,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "GMT-USD",
     "leverage_max": 3,
-    "price_usd": 0.004323,
-    "volume_24h_usd": 202849.440132,
-    "open_interest_base": 25900912.0,
-    "open_interest_usd": 111969.64257599998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.004155,
+    "volume_24h_usd": 71341.854023,
+    "open_interest_base": 29337174.0,
+    "open_interest_usd": 121895.95796999999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SUPER-USD",
     "leverage_max": 3,
-    "price_usd": 0.094052,
-    "volume_24h_usd": 61263.564821,
-    "open_interest_base": 1710724.0,
-    "open_interest_usd": 160897.013648,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0873,
+    "volume_24h_usd": 62360.20178,
+    "open_interest_base": 1586866.0,
+    "open_interest_usd": 138533.4018,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -976,7 +976,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -987,62 +987,62 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "JUP-USD",
     "leverage_max": 10,
-    "price_usd": 0.1982,
-    "volume_24h_usd": 1625935.1817399994,
-    "open_interest_base": 36099124.0,
-    "open_interest_usd": 7154846.3768,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.186088,
+    "volume_24h_usd": 2486961.1833800008,
+    "open_interest_base": 35279312.0,
+    "open_interest_usd": 6565056.611456,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "KLUNC-USD",
     "leverage_max": 3,
-    "price_usd": 0.037608,
-    "volume_24h_usd": 371161.3592760002,
-    "open_interest_base": 15145208.0,
-    "open_interest_usd": 569580.982464,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.036307,
+    "volume_24h_usd": 228405.820425,
+    "open_interest_base": 16476542.0,
+    "open_interest_usd": 598213.810394,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "RSR-USD",
     "leverage_max": 3,
-    "price_usd": 0.000995,
-    "volume_24h_usd": 21969.682837,
-    "open_interest_base": 133302646.0,
-    "open_interest_usd": 132636.13277,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.000965,
+    "volume_24h_usd": 37675.178137,
+    "open_interest_base": 130364718.0,
+    "open_interest_usd": 125801.95287000001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "GALA-USD",
     "leverage_max": 3,
-    "price_usd": 0.001102,
-    "volume_24h_usd": 185648.306075,
-    "open_interest_base": 258545076.0,
-    "open_interest_usd": 284916.673752,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.001036,
+    "volume_24h_usd": 309980.690965,
+    "open_interest_base": 242575282.0,
+    "open_interest_usd": 251307.99215200002,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "JTO-USD",
     "leverage_max": 5,
-    "price_usd": 0.162021,
-    "volume_24h_usd": 174967.28126,
-    "open_interest_base": 5997870.0,
-    "open_interest_usd": 971780.89527,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.15298,
+    "volume_24h_usd": 238249.1248100001,
+    "open_interest_base": 5812784.0,
+    "open_interest_usd": 889239.69632,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1053,18 +1053,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ACE-USD",
     "leverage_max": 3,
-    "price_usd": 0.0707,
-    "volume_24h_usd": 127963.247383,
-    "open_interest_base": 2174287.64,
-    "open_interest_usd": 153722.13614800002,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0669,
+    "volume_24h_usd": 93208.772936,
+    "open_interest_base": 2015707.42,
+    "open_interest_usd": 134850.826398,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1075,139 +1075,139 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "WIF-USD",
     "leverage_max": 5,
-    "price_usd": 0.112213,
-    "volume_24h_usd": 707322.9814500002,
-    "open_interest_base": 14230464.0,
-    "open_interest_usd": 1596843.056832,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.10515,
+    "volume_24h_usd": 1281624.4509100006,
+    "open_interest_base": 14475320.0,
+    "open_interest_usd": 1522079.8979999998,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "CAKE-USD",
     "leverage_max": 3,
-    "price_usd": 1.4055,
-    "volume_24h_usd": 199789.1772799999,
-    "open_interest_base": 638271.7999999999,
-    "open_interest_usd": 897091.0148999998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 1.3576,
+    "volume_24h_usd": 288746.9964299999,
+    "open_interest_base": 573302.6,
+    "open_interest_usd": 778315.6097599999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PEOPLE-USD",
     "leverage_max": 3,
-    "price_usd": 0.004044,
-    "volume_24h_usd": 23165.445206,
-    "open_interest_base": 30997250.0,
-    "open_interest_usd": 125352.879,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.003895,
+    "volume_24h_usd": 35512.109064,
+    "open_interest_base": 31732192.0,
+    "open_interest_usd": 123596.88784,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ENS-USD",
     "leverage_max": 5,
-    "price_usd": 2.89,
-    "volume_24h_usd": 258275.8624630001,
-    "open_interest_base": 148608.28,
-    "open_interest_usd": 429477.9292,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 2.778,
+    "volume_24h_usd": 144955.426386,
+    "open_interest_base": 149604.14,
+    "open_interest_usd": 415600.30092000007,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ETC-USD",
     "leverage_max": 5,
-    "price_usd": 4.7658,
-    "volume_24h_usd": 853954.9522979996,
-    "open_interest_base": 240691.96,
-    "open_interest_usd": 1147089.7429679998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 4.575,
+    "volume_24h_usd": 446908.7746220002,
+    "open_interest_base": 249305.8,
+    "open_interest_usd": 1140574.035,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "XAI-USD",
     "leverage_max": 3,
-    "price_usd": 0.00427,
-    "volume_24h_usd": 14546.376847,
-    "open_interest_base": 28315706.2,
-    "open_interest_usd": 120908.065474,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.00407,
+    "volume_24h_usd": 26557.58943,
+    "open_interest_base": 28043008.2,
+    "open_interest_usd": 114135.04337399999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MANTA-USD",
     "leverage_max": 3,
-    "price_usd": 0.02888,
-    "volume_24h_usd": 18479.559017,
-    "open_interest_base": 5824327.8,
-    "open_interest_usd": 168206.58686399998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.02745,
+    "volume_24h_usd": 49748.745685,
+    "open_interest_base": 6184853.4,
+    "open_interest_usd": 169774.22583,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "UMA-USD",
     "leverage_max": 3,
-    "price_usd": 0.21475,
-    "volume_24h_usd": 182667.026097,
-    "open_interest_base": 1502559.0,
-    "open_interest_usd": 322674.54524999997,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.20724,
+    "volume_24h_usd": 189962.144256,
+    "open_interest_base": 1515158.0,
+    "open_interest_usd": 314001.34392,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ONDO-USD",
     "leverage_max": 10,
-    "price_usd": 0.21375,
-    "volume_24h_usd": 1642884.6826000002,
-    "open_interest_base": 38605904.0,
-    "open_interest_usd": 8252011.9799999995,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.2052,
+    "volume_24h_usd": 4322780.10386,
+    "open_interest_base": 39958396.0,
+    "open_interest_usd": 8199462.8592,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ALT-USD",
     "leverage_max": 3,
-    "price_usd": 0.00363,
-    "volume_24h_usd": 43668.191065,
-    "open_interest_base": 102297020.0,
-    "open_interest_usd": 371338.1826,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.003425,
+    "volume_24h_usd": 34607.57966,
+    "open_interest_base": 99957088.0,
+    "open_interest_usd": 342353.02640000003,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ZETA-USD",
     "leverage_max": 3,
-    "price_usd": 0.02373,
-    "volume_24h_usd": 540702.0674469998,
-    "open_interest_base": 26986621.400000002,
-    "open_interest_usd": 640392.5258220001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.02355,
+    "volume_24h_usd": 706292.4390870002,
+    "open_interest_base": 22042786.200000003,
+    "open_interest_usd": 519107.6150100001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "DYM-USD",
     "leverage_max": 3,
-    "price_usd": 0.00882,
-    "volume_24h_usd": 261839.7214,
-    "open_interest_base": 33229530.8,
-    "open_interest_usd": 293084.461656,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.00786,
+    "volume_24h_usd": 186622.7454029999,
+    "open_interest_base": 32357915.4,
+    "open_interest_usd": 254333.215044,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1218,18 +1218,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "W-USD",
     "leverage_max": 5,
-    "price_usd": 0.00707,
-    "volume_24h_usd": 142270.79106,
-    "open_interest_base": 127288996.2,
-    "open_interest_usd": 899933.203134,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.00664,
+    "volume_24h_usd": 355051.6197649998,
+    "open_interest_base": 135613527.40000004,
+    "open_interest_usd": 900473.8219360003,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1240,18 +1240,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "STRK-USD",
     "leverage_max": 5,
-    "price_usd": 0.03831,
-    "volume_24h_usd": 8471318.342813997,
-    "open_interest_base": 309055081.79999995,
-    "open_interest_usd": 11839900.183757998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.04893,
+    "volume_24h_usd": 19908846.509894013,
+    "open_interest_base": 321474956.8000001,
+    "open_interest_usd": 15729769.636224004,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1262,7 +1262,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1273,29 +1273,29 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "TAO-USD",
     "leverage_max": 5,
-    "price_usd": 157.925,
-    "volume_24h_usd": 6726004.215690003,
-    "open_interest_base": 97743.758,
-    "open_interest_usd": 15436182.982150001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 147.381,
+    "volume_24h_usd": 13162084.208110003,
+    "open_interest_base": 94923.866,
+    "open_interest_usd": 13989974.294946,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "AR-USD",
     "leverage_max": 5,
-    "price_usd": 1.9176,
-    "volume_24h_usd": 77568.461681,
-    "open_interest_base": 158626.2,
-    "open_interest_usd": 304181.60112,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 1.838,
+    "volume_24h_usd": 176177.507566,
+    "open_interest_base": 152470.8,
+    "open_interest_usd": 280241.3304,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1306,117 +1306,117 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "KFLOKI-USD",
     "leverage_max": 5,
-    "price_usd": 0.014095,
-    "volume_24h_usd": 214763.1428870001,
-    "open_interest_base": 20258406.0,
-    "open_interest_usd": 285542.23257,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.013815,
+    "volume_24h_usd": 108765.657313,
+    "open_interest_base": 19243848.0,
+    "open_interest_usd": 265853.76012,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BOME-USD",
     "leverage_max": 3,
-    "price_usd": 0.000417,
-    "volume_24h_usd": 50322.360801,
-    "open_interest_base": 404145466.0,
-    "open_interest_usd": 168528.659322,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0004,
+    "volume_24h_usd": 64672.673846,
+    "open_interest_base": 398284438.0,
+    "open_interest_usd": 159313.7752,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ETHFI-USD",
     "leverage_max": 5,
-    "price_usd": 0.3594,
-    "volume_24h_usd": 676795.0966739999,
-    "open_interest_base": 22064744.799999997,
-    "open_interest_usd": 7930069.281119999,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.344,
+    "volume_24h_usd": 1291207.2913119998,
+    "open_interest_base": 22020525.2,
+    "open_interest_usd": 7575060.668799999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ENA-USD",
     "leverage_max": 10,
-    "price_usd": 0.10285,
-    "volume_24h_usd": 8032169.614206999,
-    "open_interest_base": 354266216.0,
-    "open_interest_usd": 36436280.3156,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.10575,
+    "volume_24h_usd": 12362511.297167994,
+    "open_interest_base": 347891740.0,
+    "open_interest_usd": 36789551.504999995,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MNT-USD",
     "leverage_max": 5,
-    "price_usd": 0.2184,
-    "volume_24h_usd": 407350.0499360001,
-    "open_interest_base": 4072404.0,
-    "open_interest_usd": 889413.0336000001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.22245,
+    "volume_24h_usd": 504521.2987540001,
+    "open_interest_base": 4185087.4000000004,
+    "open_interest_usd": 930972.6921300001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "TNSR-USD",
     "leverage_max": 3,
-    "price_usd": 0.01446,
-    "volume_24h_usd": 191627.100133,
-    "open_interest_base": 7537509.0,
-    "open_interest_usd": 108992.38014000001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.01377,
+    "volume_24h_usd": 125349.878873,
+    "open_interest_base": 7427282.4,
+    "open_interest_usd": 102273.678648,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SAGA-USD",
     "leverage_max": 3,
-    "price_usd": 0.01272,
-    "volume_24h_usd": 314569.9544059999,
-    "open_interest_base": 131419746.4,
-    "open_interest_usd": 1671659.174208,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.01213,
+    "volume_24h_usd": 178313.357588,
+    "open_interest_base": 131482603.2,
+    "open_interest_usd": 1594883.976816,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MERL-USD",
     "leverage_max": 3,
-    "price_usd": 0.024855,
-    "volume_24h_usd": 36277.422805,
-    "open_interest_base": 20780044.0,
-    "open_interest_usd": 516487.99361999996,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.02516,
+    "volume_24h_usd": 103067.585033,
+    "open_interest_base": 21519356.0,
+    "open_interest_usd": 541426.99696,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "HBAR-USD",
     "leverage_max": 5,
-    "price_usd": 0.047417,
-    "volume_24h_usd": 1038119.8818629998,
-    "open_interest_base": 81335924.0,
-    "open_interest_usd": 3856705.508308,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.046417,
+    "volume_24h_usd": 805425.9426390002,
+    "open_interest_base": 84003610.0,
+    "open_interest_usd": 3899195.56537,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "POPCAT-USD",
     "leverage_max": 3,
-    "price_usd": 0.02405,
-    "volume_24h_usd": 61577.82781,
-    "open_interest_base": 16850860.0,
-    "open_interest_usd": 405263.18299999996,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.022852,
+    "volume_24h_usd": 77308.935483,
+    "open_interest_base": 17431014.0,
+    "open_interest_usd": 398333.53192800004,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1427,84 +1427,84 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "EIGEN-USD",
     "leverage_max": 5,
-    "price_usd": 0.067,
-    "volume_24h_usd": 431069.815448,
-    "open_interest_base": 16063500.180000002,
-    "open_interest_usd": 1076254.51206,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0636,
+    "volume_24h_usd": 1017566.1314110002,
+    "open_interest_base": 19703479.8,
+    "open_interest_usd": 1253141.3152800002,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "REZ-USD",
     "leverage_max": 3,
-    "price_usd": 0.002436,
-    "volume_24h_usd": 108421.463018,
-    "open_interest_base": 115827014.0,
-    "open_interest_usd": 282154.60610399995,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.002339,
+    "volume_24h_usd": 195873.74154,
+    "open_interest_base": 118682402.0,
+    "open_interest_usd": 277598.138278,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "NOT-USD",
     "leverage_max": 3,
-    "price_usd": 0.000235,
-    "volume_24h_usd": 38728.618431,
-    "open_interest_base": 731604886.0,
-    "open_interest_usd": 171927.14820999998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.000225,
+    "volume_24h_usd": 80168.828781,
+    "open_interest_base": 707361018.0,
+    "open_interest_usd": 159156.22905,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "TURBO-USD",
     "leverage_max": 3,
-    "price_usd": 0.000474,
-    "volume_24h_usd": 21459.04718,
-    "open_interest_base": 211000760.0,
-    "open_interest_usd": 100014.36024,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.000453,
+    "volume_24h_usd": 35198.909508,
+    "open_interest_base": 208284662.0,
+    "open_interest_usd": 94352.951886,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BRETT-USD",
     "leverage_max": 3,
-    "price_usd": 0.002609,
-    "volume_24h_usd": 34209.767736,
-    "open_interest_base": 45351572.0,
-    "open_interest_usd": 118322.251348,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0025,
+    "volume_24h_usd": 34870.459844,
+    "open_interest_base": 47602540.0,
+    "open_interest_usd": 119006.35,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "IO-USD",
     "leverage_max": 3,
-    "price_usd": 0.0726,
-    "volume_24h_usd": 71887.345066,
-    "open_interest_base": 4846379.6,
-    "open_interest_usd": 351847.15896,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.06875,
+    "volume_24h_usd": 119662.455904,
+    "open_interest_base": 4666731.8,
+    "open_interest_usd": 320837.81125,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ZK-USD",
     "leverage_max": 5,
-    "price_usd": 0.005868,
-    "volume_24h_usd": 190016.827995,
-    "open_interest_base": 79368384.0,
-    "open_interest_usd": 465733.677312,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.005555,
+    "volume_24h_usd": 406165.180213,
+    "open_interest_base": 85754778.0,
+    "open_interest_usd": 476367.79179,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1515,7 +1515,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1526,7 +1526,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1537,18 +1537,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "RENDER-USD",
     "leverage_max": 5,
-    "price_usd": 1.0525,
-    "volume_24h_usd": 511318.4436999999,
-    "open_interest_base": 1171811.8,
-    "open_interest_usd": 1233331.9195,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.9965,
+    "volume_24h_usd": 991756.0595309996,
+    "open_interest_base": 1242552.8,
+    "open_interest_usd": 1238203.8652000001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1559,18 +1559,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "POL-USD",
     "leverage_max": 5,
-    "price_usd": 0.061235,
-    "volume_24h_usd": 150770.675714,
-    "open_interest_base": 42365264.0,
-    "open_interest_usd": 2594236.94104,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.05852,
+    "volume_24h_usd": 372158.154688,
+    "open_interest_base": 44317106.0,
+    "open_interest_usd": 2593437.04312,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1581,29 +1581,29 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "CELO-USD",
     "leverage_max": 3,
-    "price_usd": 0.048105,
-    "volume_24h_usd": 11868.877866,
-    "open_interest_base": 7869760.0,
-    "open_interest_usd": 378574.80480000004,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.046082,
+    "volume_24h_usd": 31596.23482,
+    "open_interest_base": 7794556.0,
+    "open_interest_usd": 359188.72959199996,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "HMSTR-USD",
     "leverage_max": 3,
-    "price_usd": 9.6e-05,
-    "volume_24h_usd": 11222.95263,
-    "open_interest_base": 19384395348.0,
-    "open_interest_usd": 1860901.953408,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 9.1e-05,
+    "volume_24h_usd": 15413.319129,
+    "open_interest_base": 19336070370.0,
+    "open_interest_usd": 1759582.4036700001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1614,7 +1614,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1625,84 +1625,84 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "KNEIRO-USD",
     "leverage_max": 3,
-    "price_usd": 0.03774,
-    "volume_24h_usd": 16215.242395,
-    "open_interest_base": 1149664.8,
-    "open_interest_usd": 43388.34955200001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.03591,
+    "volume_24h_usd": 31333.094281,
+    "open_interest_base": 1287848.2,
+    "open_interest_usd": 46246.628862,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "GOAT-USD",
     "leverage_max": 3,
-    "price_usd": 0.009928,
-    "volume_24h_usd": 99891.571596,
-    "open_interest_base": 88681254.0,
-    "open_interest_usd": 880427.4897119999,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.00944,
+    "volume_24h_usd": 106981.492299,
+    "open_interest_base": 91566584.0,
+    "open_interest_usd": 864388.55296,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MOODENG-USD",
     "leverage_max": 3,
-    "price_usd": 0.024352,
-    "volume_24h_usd": 54359.930355,
-    "open_interest_base": 8618114.0,
-    "open_interest_usd": 209868.312128,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.023185,
+    "volume_24h_usd": 134468.133017,
+    "open_interest_base": 9165402.0,
+    "open_interest_usd": 212499.84537,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "GRASS-USD",
     "leverage_max": 3,
-    "price_usd": 0.30789,
-    "volume_24h_usd": 857963.4693840002,
-    "open_interest_base": 19818385.8,
-    "open_interest_usd": 6101882.803962,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.2962,
+    "volume_24h_usd": 1086012.2308399999,
+    "open_interest_base": 19579611.6,
+    "open_interest_usd": 5799480.955920001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PURR-USD",
     "leverage_max": 3,
-    "price_usd": 0.05513,
-    "volume_24h_usd": 555627.299198,
-    "open_interest_base": 97181536.0,
-    "open_interest_usd": 5357618.0796799995,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.05244,
+    "volume_24h_usd": 724824.541343,
+    "open_interest_base": 100728308.0,
+    "open_interest_usd": 5282192.47152,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PNUT-USD",
     "leverage_max": 3,
-    "price_usd": 0.02284,
-    "volume_24h_usd": 199734.831976,
-    "open_interest_base": 11342171.0,
-    "open_interest_usd": 259055.18563999998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0194,
+    "volume_24h_usd": 1403021.0235680002,
+    "open_interest_base": 30600429.8,
+    "open_interest_usd": 593648.3381200001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "XLM-USD",
     "leverage_max": 5,
-    "price_usd": 0.1218,
-    "volume_24h_usd": 826390.1352899995,
-    "open_interest_base": 27992562.0,
-    "open_interest_usd": 3409494.0516000004,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.11885,
+    "volume_24h_usd": 1163516.1775,
+    "open_interest_base": 29018960.0,
+    "open_interest_usd": 3448903.3959999997,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1713,117 +1713,117 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SAND-USD",
     "leverage_max": 5,
-    "price_usd": 0.027715,
-    "volume_24h_usd": 87360.164489,
-    "open_interest_base": 9080288.0,
-    "open_interest_usd": 251660.18192,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.02692,
+    "volume_24h_usd": 107484.003912,
+    "open_interest_base": 9306612.0,
+    "open_interest_usd": 250533.99504,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "IOTA-USD",
     "leverage_max": 3,
-    "price_usd": 0.025178,
-    "volume_24h_usd": 44512.398992,
-    "open_interest_base": 11035372.0,
-    "open_interest_usd": 277848.596216,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.024219,
+    "volume_24h_usd": 88963.894571,
+    "open_interest_base": 10436140.0,
+    "open_interest_usd": 252752.87466,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ALGO-USD",
     "leverage_max": 5,
-    "price_usd": 0.0924,
-    "volume_24h_usd": 1103952.4206749997,
-    "open_interest_base": 48839224.0,
-    "open_interest_usd": 4512744.2976,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.10065,
+    "volume_24h_usd": 4338697.693910002,
+    "open_interest_base": 50948456.0,
+    "open_interest_usd": 5127962.0964,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "HYPE-USD",
     "leverage_max": 10,
-    "price_usd": 62.69,
-    "volume_24h_usd": 222042964.81001976,
-    "open_interest_base": 18376042.14000005,
-    "open_interest_usd": 1151994081.756603,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 61.3262,
+    "volume_24h_usd": 363121059.8095903,
+    "open_interest_base": 18531173.940000013,
+    "open_interest_usd": 1136446479.2792287,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ME-USD",
     "leverage_max": 3,
-    "price_usd": 0.02806,
-    "volume_24h_usd": 73336.111717,
-    "open_interest_base": 7010627.800000001,
-    "open_interest_usd": 196718.21606800004,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.02643,
+    "volume_24h_usd": 95688.408139,
+    "open_interest_base": 7350420.800000001,
+    "open_interest_usd": 194271.621744,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MOVE-USD",
     "leverage_max": 3,
-    "price_usd": 0.00367,
-    "volume_24h_usd": 28953.103738,
-    "open_interest_base": 59448670.0,
-    "open_interest_usd": 218176.6189,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.003533,
+    "volume_24h_usd": 42632.046231,
+    "open_interest_base": 58700206.0,
+    "open_interest_usd": 207387.827798,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "VIRTUAL-USD",
     "leverage_max": 5,
-    "price_usd": 0.2637,
-    "volume_24h_usd": 159141.3807520001,
-    "open_interest_base": 6140385.600000001,
-    "open_interest_usd": 1619219.6827200002,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.25221,
+    "volume_24h_usd": 395022.4289579998,
+    "open_interest_base": 6366003.4,
+    "open_interest_usd": 1605569.7175140001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PENGU-USD",
     "leverage_max": 5,
-    "price_usd": 0.003215,
-    "volume_24h_usd": 352495.5452019998,
-    "open_interest_base": 481288440.0,
-    "open_interest_usd": 1547342.3346,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.003057,
+    "volume_24h_usd": 719784.431954,
+    "open_interest_base": 524358714.0,
+    "open_interest_usd": 1602964.588698,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "USUAL-USD",
     "leverage_max": 3,
-    "price_usd": 0.00943,
-    "volume_24h_usd": 1141908.6966580001,
-    "open_interest_base": 107399352.80000001,
-    "open_interest_usd": 1012775.896904,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.00989,
+    "volume_24h_usd": 1618770.4151470005,
+    "open_interest_base": 113686064.8,
+    "open_interest_usd": 1124355.1808719998,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "FARTCOIN-USD",
     "leverage_max": 10,
-    "price_usd": 0.0581,
-    "volume_24h_usd": 2166584.5290880008,
-    "open_interest_base": 116680248.80000001,
-    "open_interest_usd": 6779122.45528,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.05599,
+    "volume_24h_usd": 3283418.5255370005,
+    "open_interest_base": 115076129.19999999,
+    "open_interest_usd": 6443112.473907999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1834,18 +1834,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "AIXBT-USD",
     "leverage_max": 3,
-    "price_usd": 0.009855,
-    "volume_24h_usd": 125687.300748,
-    "open_interest_base": 11592372.0,
-    "open_interest_usd": 114242.82605999999,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.009675,
+    "volume_24h_usd": 154044.848783,
+    "open_interest_base": 11857592.0,
+    "open_interest_usd": 114722.20259999999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1856,95 +1856,95 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BIO-USD",
     "leverage_max": 3,
-    "price_usd": 0.012155,
-    "volume_24h_usd": 91890.914634,
-    "open_interest_base": 37171656.0,
-    "open_interest_usd": 451821.47867999994,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.01122,
+    "volume_24h_usd": 95972.338279,
+    "open_interest_base": 37973882.0,
+    "open_interest_usd": 426066.95604,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "GRIFFAIN-USD",
     "leverage_max": 3,
-    "price_usd": 0.008223,
-    "volume_24h_usd": 11930.63822,
-    "open_interest_base": 92426064.0,
-    "open_interest_usd": 760019.524272,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.007836,
+    "volume_24h_usd": 21537.383096,
+    "open_interest_base": 91431478.0,
+    "open_interest_usd": 716457.061608,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SPX-USD",
     "leverage_max": 5,
-    "price_usd": 0.24155,
-    "volume_24h_usd": 352731.4991740002,
-    "open_interest_base": 6698959.8,
-    "open_interest_usd": 1618133.73969,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.23726,
+    "volume_24h_usd": 478077.9449679998,
+    "open_interest_base": 6806195.400000001,
+    "open_interest_usd": 1614837.9206040003,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "S-USD",
     "leverage_max": 5,
-    "price_usd": 0.0243,
-    "volume_24h_usd": 112231.919272,
-    "open_interest_base": 15420902.0,
-    "open_interest_usd": 374727.9186,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.023575,
+    "volume_24h_usd": 134814.0845739999,
+    "open_interest_base": 15075024.0,
+    "open_interest_usd": 355393.6908,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MORPHO-USD",
     "leverage_max": 5,
-    "price_usd": 1.3693,
-    "volume_24h_usd": 465435.82435,
-    "open_interest_base": 2226173.6,
-    "open_interest_usd": 3048299.51048,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 1.2956,
+    "volume_24h_usd": 792844.6186400003,
+    "open_interest_base": 2166224.8000000003,
+    "open_interest_usd": 2806560.8508800007,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "TRUMP-USD",
     "leverage_max": 10,
-    "price_usd": 0.79885,
-    "volume_24h_usd": 10963052.760700995,
-    "open_interest_base": 12811632.000000004,
-    "open_interest_usd": 10234572.223200003,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.74635,
+    "volume_24h_usd": 6322762.511997995,
+    "open_interest_base": 12133783.799999997,
+    "open_interest_usd": 9056049.539129997,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MELANIA-USD",
     "leverage_max": 3,
-    "price_usd": 0.04457,
-    "volume_24h_usd": 199685.890471,
-    "open_interest_base": 21426787.199999996,
-    "open_interest_usd": 954991.9055039998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0417,
+    "volume_24h_usd": 150779.782172,
+    "open_interest_base": 21300228.2,
+    "open_interest_usd": 888219.51594,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ANIME-USD",
     "leverage_max": 3,
-    "price_usd": 0.00199,
-    "volume_24h_usd": 82740.888583,
-    "open_interest_base": 101888784.0,
-    "open_interest_usd": 202758.68016,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.001873,
+    "volume_24h_usd": 118147.587587,
+    "open_interest_base": 93425060.0,
+    "open_interest_usd": 174985.13738,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1955,18 +1955,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "VVV-USD",
     "leverage_max": 3,
-    "price_usd": 23.142,
-    "volume_24h_usd": 4454126.516549999,
-    "open_interest_base": 2287445.2000000007,
-    "open_interest_usd": 52936056.81840001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 21.992,
+    "volume_24h_usd": 14424346.633639997,
+    "open_interest_base": 2304121.6000000006,
+    "open_interest_usd": 50672242.22720002,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1977,18 +1977,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BERA-USD",
     "leverage_max": 5,
-    "price_usd": 0.06604,
-    "volume_24h_usd": 168135.7465470001,
-    "open_interest_base": 14312790.8,
-    "open_interest_usd": 945216.704432,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0619,
+    "volume_24h_usd": 137654.437206,
+    "open_interest_base": 13384429.8,
+    "open_interest_usd": 828496.20462,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -1999,18 +1999,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "LAYER-USD",
     "leverage_max": 3,
-    "price_usd": 0.0344,
-    "volume_24h_usd": 32566.603011,
-    "open_interest_base": 3834892.0,
-    "open_interest_usd": 131920.2848,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.033366,
+    "volume_24h_usd": 28038.132247,
+    "open_interest_base": 3923404.0,
+    "open_interest_usd": 130908.297864,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -2021,7 +2021,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -2032,40 +2032,40 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "KAITO-USD",
     "leverage_max": 5,
-    "price_usd": 0.11588,
-    "volume_24h_usd": 244977.83349,
-    "open_interest_base": 3830698.0,
-    "open_interest_usd": 443901.28424,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.10511,
+    "volume_24h_usd": 666365.6678800004,
+    "open_interest_base": 3749930.0,
+    "open_interest_usd": 394155.1423,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "NIL-USD",
     "leverage_max": 3,
-    "price_usd": 0.035562,
-    "volume_24h_usd": 106400.971354,
-    "open_interest_base": 15291126.0,
-    "open_interest_usd": 543783.022812,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.03368,
+    "volume_24h_usd": 190311.498733,
+    "open_interest_base": 14127218.0,
+    "open_interest_usd": 475804.70224,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PAXG-USD",
     "leverage_max": 10,
-    "price_usd": 3660.1,
-    "volume_24h_usd": 1382041.9638,
-    "open_interest_base": 5019.286,
-    "open_interest_usd": 18371088.6886,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 3690.9,
+    "volume_24h_usd": 2125098.3853,
+    "open_interest_base": 5210.96,
+    "open_interest_usd": 19233132.264000002,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -2076,62 +2076,62 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "BABY-USD",
     "leverage_max": 3,
-    "price_usd": 0.004715,
-    "volume_24h_usd": 244246.365402,
-    "open_interest_base": 86377378.0,
-    "open_interest_usd": 407269.33726999996,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0044,
+    "volume_24h_usd": 410491.2724880001,
+    "open_interest_base": 86089942.0,
+    "open_interest_usd": 378795.74480000004,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "WCT-USD",
     "leverage_max": 3,
-    "price_usd": 0.024565,
-    "volume_24h_usd": 32934.848427,
-    "open_interest_base": 3811584.0,
-    "open_interest_usd": 93631.56096,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.02304,
+    "volume_24h_usd": 36433.377344,
+    "open_interest_base": 3645314.0,
+    "open_interest_usd": 83988.03456,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "HYPER-USD",
     "leverage_max": 3,
-    "price_usd": 0.0323,
-    "volume_24h_usd": 22612.828918,
-    "open_interest_base": 1749638.0,
-    "open_interest_usd": 56513.307400000005,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.031058,
+    "volume_24h_usd": 46467.362885,
+    "open_interest_base": 1838730.0,
+    "open_interest_usd": 57107.27634,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ZORA-USD",
     "leverage_max": 3,
-    "price_usd": 0.003551,
-    "volume_24h_usd": 38889.182259,
-    "open_interest_base": 80350128.0,
-    "open_interest_usd": 285323.304528,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.003378,
+    "volume_24h_usd": 82345.893538,
+    "open_interest_base": 74354090.0,
+    "open_interest_usd": 251168.11602,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "INIT-USD",
     "leverage_max": 3,
-    "price_usd": 0.172937,
-    "volume_24h_usd": 13964971.299419997,
-    "open_interest_base": 6782190.0,
-    "open_interest_usd": 1172891.59203,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.14694,
+    "volume_24h_usd": 5207013.9575200025,
+    "open_interest_base": 6480652.0,
+    "open_interest_usd": 952267.0048799999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -2142,7 +2142,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -2153,73 +2153,73 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "NXPC-USD",
     "leverage_max": 3,
-    "price_usd": 0.098923,
-    "volume_24h_usd": 39447.87528,
-    "open_interest_base": 1246062.0,
-    "open_interest_usd": 123264.191226,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.09715,
+    "volume_24h_usd": 32940.168699,
+    "open_interest_base": 1280998.0,
+    "open_interest_usd": 124448.9557,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SOPH-USD",
     "leverage_max": 3,
-    "price_usd": 0.000663,
-    "volume_24h_usd": 77131.319899,
-    "open_interest_base": 485756532.0,
-    "open_interest_usd": 322056.580716,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.000612,
+    "volume_24h_usd": 153662.8939340001,
+    "open_interest_base": 493240392.0,
+    "open_interest_usd": 301863.119904,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "RESOLV-USD",
     "leverage_max": 3,
-    "price_usd": 0.00989,
-    "volume_24h_usd": 83369.071873,
-    "open_interest_base": 161772818.0,
-    "open_interest_usd": 1599933.1700199998,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.0096,
+    "volume_24h_usd": 98539.218258,
+    "open_interest_base": 161058088.0,
+    "open_interest_usd": 1546157.6448,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SYRUP-USD",
     "leverage_max": 3,
-    "price_usd": 0.068044,
-    "volume_24h_usd": 123616.863696,
-    "open_interest_base": 41935054.0,
-    "open_interest_usd": 2853428.814376,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.06555,
+    "volume_24h_usd": 190339.872381,
+    "open_interest_base": 42540252.0,
+    "open_interest_usd": 2788513.5186,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PUMP-USD",
     "leverage_max": 10,
-    "price_usd": 0.002478,
-    "volume_24h_usd": 8805889.23043,
-    "open_interest_base": 17625224062.0,
-    "open_interest_usd": 43675305.225636005,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.002368,
+    "volume_24h_usd": 16203556.572788995,
+    "open_interest_base": 18049804906.0,
+    "open_interest_usd": 42741938.017408,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PROVE-USD",
     "leverage_max": 3,
-    "price_usd": 0.0949,
-    "volume_24h_usd": 72722.877639,
-    "open_interest_base": 1039110.0,
-    "open_interest_usd": 98611.539,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.095905,
+    "volume_24h_usd": 76586.92891,
+    "open_interest_base": 981568.0,
+    "open_interest_usd": 94137.27904000001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
@@ -2230,358 +2230,358 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-14"
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "XPL-USD",
     "leverage_max": 5,
-    "price_usd": 0.026265,
-    "volume_24h_usd": 7970372.5774409985,
-    "open_interest_base": 408311146.0,
-    "open_interest_usd": 10724292.24969,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.024975,
+    "volume_24h_usd": 4038183.921139002,
+    "open_interest_base": 380674676.0,
+    "open_interest_usd": 9507350.0331,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "WLFI-USD",
     "leverage_max": 5,
-    "price_usd": 0.006939,
-    "volume_24h_usd": 5258069.1334169945,
-    "open_interest_base": 946175226.0,
-    "open_interest_usd": 6565509.893213999,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.006345,
+    "volume_24h_usd": 3761577.5678469986,
+    "open_interest_base": 1023666878.0,
+    "open_interest_usd": 6495166.34091,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "LINEA-USD",
     "leverage_max": 3,
-    "price_usd": 0.001719,
-    "volume_24h_usd": 238413.8630830001,
-    "open_interest_base": 371047604.0,
-    "open_interest_usd": 637830.831276,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.001637,
+    "volume_24h_usd": 191066.610549,
+    "open_interest_base": 374052054.0,
+    "open_interest_usd": 612323.212398,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SKY-USD",
     "leverage_max": 3,
-    "price_usd": 0.043205,
-    "volume_24h_usd": 354888.7630690001,
-    "open_interest_base": 74094276.0,
-    "open_interest_usd": 3201243.19458,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.04234,
+    "volume_24h_usd": 248131.5687270001,
+    "open_interest_base": 73525344.0,
+    "open_interest_usd": 3113063.06496,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ASTER-USD",
     "leverage_max": 5,
-    "price_usd": 0.3912,
-    "volume_24h_usd": 1823651.4384199998,
-    "open_interest_base": 20601230.0,
-    "open_interest_usd": 8059201.176,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.3898,
+    "volume_24h_usd": 1384297.1605200004,
+    "open_interest_base": 20857764.0,
+    "open_interest_usd": 8130356.407199999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "AVNT-USD",
     "leverage_max": 5,
-    "price_usd": 0.05209,
-    "volume_24h_usd": 62210.064294,
-    "open_interest_base": 10702248.0,
-    "open_interest_usd": 557480.09832,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.049815,
+    "volume_24h_usd": 103157.402314,
+    "open_interest_base": 10895444.0,
+    "open_interest_usd": 542756.5428599999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "STBL-USD",
     "leverage_max": 3,
-    "price_usd": 0.017278,
-    "volume_24h_usd": 121061.184722,
-    "open_interest_base": 79745876.0,
-    "open_interest_usd": 1377849.2455280002,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.016157,
+    "volume_24h_usd": 1545894.1898909996,
+    "open_interest_base": 73788346.0,
+    "open_interest_usd": 1192198.306322,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "0G-USD",
     "leverage_max": 3,
-    "price_usd": 0.0798,
-    "volume_24h_usd": 108228.326318,
-    "open_interest_base": 4967862.0,
-    "open_interest_usd": 396435.38759999996,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.074,
+    "volume_24h_usd": 182792.085945,
+    "open_interest_base": 4963812.0,
+    "open_interest_usd": 367322.088,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "HEMI-USD",
     "leverage_max": 3,
-    "price_usd": 0.002445,
-    "volume_24h_usd": 121112.48209,
-    "open_interest_base": 138766498.0,
-    "open_interest_usd": 339284.08761000005,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.002152,
+    "volume_24h_usd": 125729.367019,
+    "open_interest_base": 139967694.0,
+    "open_interest_usd": 301210.477488,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "APEX-USD",
     "leverage_max": 3,
-    "price_usd": 0.13865,
-    "volume_24h_usd": 15800.89829,
-    "open_interest_base": 2251718.0,
-    "open_interest_usd": 312200.7007,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.12785,
+    "volume_24h_usd": 75689.35842,
+    "open_interest_base": 2050636.0,
+    "open_interest_usd": 262173.8126,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "2Z-USD",
     "leverage_max": 3,
-    "price_usd": 0.01328,
-    "volume_24h_usd": 148883.218757,
-    "open_interest_base": 20610630.0,
-    "open_interest_usd": 273709.1664,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.012401,
+    "volume_24h_usd": 348629.766795,
+    "open_interest_base": 16521312.0,
+    "open_interest_usd": 204880.79011200002,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ZEC-USD",
     "leverage_max": 10,
-    "price_usd": 703.63,
-    "volume_24h_usd": 80616764.43520017,
-    "open_interest_base": 252304.2,
-    "open_interest_usd": 177528804.24600002,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 632.5065,
+    "volume_24h_usd": 260890122.2843001,
+    "open_interest_base": 268298.1800000001,
+    "open_interest_usd": 169700342.78817007,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MON-USD",
     "leverage_max": 5,
-    "price_usd": 0.007395,
-    "volume_24h_usd": 7076670.021034002,
-    "open_interest_base": 2689176788.0,
-    "open_interest_usd": 19886462.34726,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.007662,
+    "volume_24h_usd": 8702343.572513005,
+    "open_interest_base": 2749691584.0,
+    "open_interest_usd": 21068136.916608002,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MET-USD",
     "leverage_max": 3,
-    "price_usd": 0.15805,
-    "volume_24h_usd": 340534.1622599999,
-    "open_interest_base": 10069752.0,
-    "open_interest_usd": 1591524.3036,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.1555,
+    "volume_24h_usd": 501870.1850200001,
+    "open_interest_base": 10987546.0,
+    "open_interest_usd": 1708563.403,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "MEGA-USD",
     "leverage_max": 3,
-    "price_usd": 0.0391,
-    "volume_24h_usd": 234010.8383999999,
-    "open_interest_base": 198864818.0,
-    "open_interest_usd": 7775614.383800001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.038495,
+    "volume_24h_usd": 374960.0649630001,
+    "open_interest_base": 198849694.0,
+    "open_interest_usd": 7654718.9705300005,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "CC-USD",
     "leverage_max": 3,
-    "price_usd": 0.072063,
-    "volume_24h_usd": 658089.2227759997,
-    "open_interest_base": 47271270.0,
-    "open_interest_usd": 3406509.53001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.073068,
+    "volume_24h_usd": 774536.5575820002,
+    "open_interest_base": 48934376.0,
+    "open_interest_usd": 3575536.9855679995,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "ICP-USD",
     "leverage_max": 5,
-    "price_usd": 1.46334,
-    "volume_24h_usd": 1014122.9506500001,
-    "open_interest_base": 984337.6,
-    "open_interest_usd": 1440420.5835840001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 1.4059,
+    "volume_24h_usd": 1538030.4987499998,
+    "open_interest_base": 1006059.0,
+    "open_interest_usd": 1414418.3480999998,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "AERO-USD",
     "leverage_max": 3,
-    "price_usd": 0.337569,
-    "volume_24h_usd": 630538.45694,
-    "open_interest_base": 18133756.0,
-    "open_interest_usd": 6121393.879164,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.3218,
+    "volume_24h_usd": 894238.6274200001,
+    "open_interest_base": 18276880.0,
+    "open_interest_usd": 5881499.983999999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "STABLE-USD",
     "leverage_max": 3,
-    "price_usd": 0.01239,
-    "volume_24h_usd": 124483.006518,
-    "open_interest_base": 28377392.0,
-    "open_interest_usd": 351595.88688,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.01142,
+    "volume_24h_usd": 133674.780463,
+    "open_interest_base": 32198844.0,
+    "open_interest_usd": 367710.79848,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "FOGO-USD",
     "leverage_max": 3,
-    "price_usd": 0.001229,
-    "volume_24h_usd": 333581.833395,
-    "open_interest_base": 66924934.0,
-    "open_interest_usd": 82250.74388600001,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.001132,
+    "volume_24h_usd": 619555.4890480002,
+    "open_interest_base": 65163952.0,
+    "open_interest_usd": 73765.593664,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "LIT-USD",
     "leverage_max": 5,
-    "price_usd": 2.117086,
-    "volume_24h_usd": 4788377.496900001,
-    "open_interest_base": 26755396.0,
-    "open_interest_usd": 56643474.296056,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 2.009331,
+    "volume_24h_usd": 12068699.610199999,
+    "open_interest_base": 25749204.0,
+    "open_interest_usd": 51738673.822523996,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "XMR-USD",
     "leverage_max": 5,
-    "price_usd": 340.78,
-    "volume_24h_usd": 21025415.421119977,
-    "open_interest_base": 118381.962,
-    "open_interest_usd": 40342205.010359995,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 352.17,
+    "volume_24h_usd": 26808035.770729996,
+    "open_interest_base": 119555.148,
+    "open_interest_usd": 42103736.47116,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "AXS-USD",
     "leverage_max": 5,
-    "price_usd": 0.509,
-    "volume_24h_usd": 92945.571011,
-    "open_interest_base": 623039.6,
-    "open_interest_usd": 317127.1564,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.49655,
+    "volume_24h_usd": 55598.487527,
+    "open_interest_base": 619664.8,
+    "open_interest_usd": 307694.55644,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "DASH-USD",
     "leverage_max": 5,
-    "price_usd": 28.383,
-    "volume_24h_usd": 199904.1595,
-    "open_interest_base": 41594.28,
-    "open_interest_usd": 1180570.44924,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 26.9364,
+    "volume_24h_usd": 314408.4280900002,
+    "open_interest_base": 42472.78,
+    "open_interest_usd": 1144063.791192,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "SKR-USD",
     "leverage_max": 3,
-    "price_usd": 0.008379,
-    "volume_24h_usd": 122077.769062,
-    "open_interest_base": 16190254.0,
-    "open_interest_usd": 135658.138266,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.008386,
+    "volume_24h_usd": 566785.6440420003,
+    "open_interest_base": 16632282.0,
+    "open_interest_usd": 139478.316852,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "AZTEC-USD",
     "leverage_max": 3,
-    "price_usd": 0.008325,
-    "volume_24h_usd": 206695.6334630001,
-    "open_interest_base": 73794880.0,
-    "open_interest_usd": 614342.376,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.007793,
+    "volume_24h_usd": 102836.39825,
+    "open_interest_base": 69746950.0,
+    "open_interest_usd": 543537.98135,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "CHIP-USD",
     "leverage_max": 3,
-    "price_usd": 0.01933,
-    "volume_24h_usd": 246749.889753,
-    "open_interest_base": 87908610.0,
-    "open_interest_usd": 1699273.4313,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.017095,
+    "volume_24h_usd": 552309.1157140003,
+    "open_interest_base": 87147892.0,
+    "open_interest_usd": 1489793.21374,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "GRAM-USD",
     "leverage_max": 5,
-    "price_usd": 0.7625,
-    "volume_24h_usd": 1411159.6537000004,
-    "open_interest_base": 8853780.0,
-    "open_interest_usd": 6751007.25,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.7315,
+    "volume_24h_usd": 2025011.9368800002,
+    "open_interest_base": 9192978.0,
+    "open_interest_usd": 6724663.407000001,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "CASHCAT-USD",
     "leverage_max": 3,
-    "price_usd": 0.0499,
-    "volume_24h_usd": 1016940.769482,
-    "open_interest_base": 143546614.0,
-    "open_interest_usd": 7162976.0386,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.046275,
+    "volume_24h_usd": 1252141.4733690002,
+    "open_interest_base": 146416898.0,
+    "open_interest_usd": 6775441.954949999,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "PONS-USD",
     "leverage_max": 3,
-    "price_usd": 0.140408,
-    "volume_24h_usd": 2577239.4455400007,
-    "open_interest_base": 51018924.0,
-    "open_interest_usd": 7163465.080992,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.13964,
+    "volume_24h_usd": 3059620.2139499993,
+    "open_interest_base": 49914192.0,
+    "open_interest_usd": 6970017.77088,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "USELESS-USD",
     "leverage_max": 3,
-    "price_usd": 0.0815,
-    "volume_24h_usd": 483099.17246,
-    "open_interest_base": 34844418.0,
-    "open_interest_usd": 2839820.0670000003,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.082616,
+    "volume_24h_usd": 951587.2924110002,
+    "open_interest_base": 35150582.0,
+    "open_interest_usd": 2904000.482512,
+    "daily_snapshot": "2026-12-15"
   },
   {
     "exchange": "hyperliquid",
     "market_type": "CROSS",
     "symbol_raw": "XTEN-USD",
     "leverage_max": 3,
-    "price_usd": 0.13157,
-    "volume_24h_usd": 1416830.4712099996,
-    "open_interest_base": 40220972.0,
-    "open_interest_usd": 5291873.28604,
-    "daily_snapshot": "2026-12-14"
+    "price_usd": 0.12974,
+    "volume_24h_usd": 1353105.660869999,
+    "open_interest_base": 40537164.0,
+    "open_interest_usd": 5259291.65736,
+    "daily_snapshot": "2026-12-15"
   }
 ]
