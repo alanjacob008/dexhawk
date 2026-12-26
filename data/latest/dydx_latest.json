@@ -4,33 +4,33 @@
     "market_type": "CROSS",
     "symbol_raw": "BTC-USD",
     "leverage_max": 50,
-    "price_usd": 49980.5,
-    "volume_24h_usd": 5766819.762,
-    "open_interest_base": 335.7954,
-    "open_interest_usd": 16783221.989699997,
-    "daily_snapshot": "2026-12-25"
+    "price_usd": 48954.62722,
+    "volume_24h_usd": 5798546.6777,
+    "open_interest_base": 339.1991,
+    "open_interest_usd": 16605365.493859502,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "ETH-USD",
     "leverage_max": 50,
-    "price_usd": 1590.9,
-    "volume_24h_usd": 4724497.8781,
-    "open_interest_base": 8231.678,
-    "open_interest_usd": 13095776.5302,
-    "daily_snapshot": "2026-12-25"
+    "price_usd": 1557.76,
+    "volume_24h_usd": 4120405.5134,
+    "open_interest_base": 8206.819,
+    "open_interest_usd": 12784254.36544,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "LINK-USD",
     "leverage_max": 10,
-    "price_usd": 7.949075508,
+    "price_usd": 7.7798321,
     "volume_24h_usd": 3538.944,
     "open_interest_base": 15288.0,
-    "open_interest_usd": 121525.466366304,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 118938.0731448,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -41,7 +41,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -52,40 +52,40 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "SOL-USD",
     "leverage_max": 20,
-    "price_usd": 61.47250177,
-    "volume_24h_usd": 242144.982,
-    "open_interest_base": 107630.2,
-    "open_interest_usd": 6616297.660005454,
-    "daily_snapshot": "2026-12-25"
+    "price_usd": 59.77,
+    "volume_24h_usd": 309934.665,
+    "open_interest_base": 108095.9,
+    "open_interest_usd": 6460891.943,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "ADA-USD",
     "leverage_max": 10,
-    "price_usd": 0.13065,
-    "volume_24h_usd": 7062.872,
-    "open_interest_base": 636560.0,
-    "open_interest_usd": 83166.564,
-    "daily_snapshot": "2026-12-25"
+    "price_usd": 0.127360152,
+    "volume_24h_usd": 7066.701,
+    "open_interest_base": 636550.0,
+    "open_interest_usd": 81071.1047556,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "AVAX-USD",
     "leverage_max": 10,
-    "price_usd": 5.9351897,
-    "volume_24h_usd": 2347.6914,
-    "open_interest_base": 4687.8,
-    "open_interest_usd": 27822.98227566,
-    "daily_snapshot": "2026-12-25"
+    "price_usd": 5.7519868,
+    "volume_24h_usd": 5566.3665,
+    "open_interest_base": 4653.8,
+    "open_interest_usd": 26768.596169840002,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -96,29 +96,29 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "LTC-USD",
     "leverage_max": 10,
-    "price_usd": 42.21,
-    "volume_24h_usd": 2815.88,
+    "price_usd": 41.54465775,
+    "volume_24h_usd": 2984.88,
     "open_interest_base": 4899.4,
-    "open_interest_usd": 206803.674,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 203543.89618034998,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "DOGE-USD",
     "leverage_max": 10,
-    "price_usd": 0.05036773737,
-    "volume_24h_usd": 1604.036,
+    "price_usd": 0.04907055766,
+    "volume_24h_usd": 1613.849,
     "open_interest_base": 2908500.0,
-    "open_interest_usd": 146494.564140645,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 142721.71695411,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -129,7 +129,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -140,18 +140,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "UNI-USD",
     "leverage_max": 10,
-    "price_usd": 4.478168317,
-    "volume_24h_usd": 14650.475,
+    "price_usd": 4.374331657,
+    "volume_24h_usd": 11652.017,
     "open_interest_base": 32128.0,
-    "open_interest_usd": 143874.59168857598,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 140538.527476096,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -162,29 +162,29 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "TRX-USD",
     "leverage_max": 10,
-    "price_usd": 0.286128323,
+    "price_usd": 0.28602838297,
     "volume_24h_usd": 0.0,
     "open_interest_base": 450400.0,
-    "open_interest_usd": 128872.1966792,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 128827.183689688,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "NEAR-USD",
     "leverage_max": 10,
-    "price_usd": 2.260810205,
-    "volume_24h_usd": 19977.415,
-    "open_interest_base": 27476.0,
-    "open_interest_usd": 62118.021192579996,
-    "daily_snapshot": "2026-12-25"
+    "price_usd": 2.256061729,
+    "volume_24h_usd": 30702.896,
+    "open_interest_base": 27431.0,
+    "open_interest_usd": 61886.029288198995,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -195,7 +195,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -206,7 +206,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -217,7 +217,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -228,7 +228,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -239,7 +239,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -250,7 +250,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -261,7 +261,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -272,7 +272,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -283,7 +283,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -294,7 +294,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -305,7 +305,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -316,7 +316,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -327,7 +327,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -338,7 +338,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -349,18 +349,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "XRP-USD",
     "leverage_max": 10,
-    "price_usd": 0.8195141475,
-    "volume_24h_usd": 18069.191,
+    "price_usd": 0.800315,
+    "volume_24h_usd": 10850.884,
     "open_interest_base": 248970.0,
-    "open_interest_usd": 204034.43730307498,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 199254.42554999999,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -371,7 +371,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -382,7 +382,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -393,29 +393,29 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "AAVE-USD",
     "leverage_max": 10,
-    "price_usd": 95.82822293,
-    "volume_24h_usd": 2043.68,
-    "open_interest_base": 281.7,
-    "open_interest_usd": 26994.810399380996,
-    "daily_snapshot": "2026-12-25"
+    "price_usd": 93.07379834,
+    "volume_24h_usd": 2248.468,
+    "open_interest_base": 279.7,
+    "open_interest_usd": 26032.741395697998,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "BNB-USD",
     "leverage_max": 10,
-    "price_usd": 468.2143892,
-    "volume_24h_usd": 14956.3071,
-    "open_interest_base": 217.87,
-    "open_interest_usd": 102009.868975004,
-    "daily_snapshot": "2026-12-25"
+    "price_usd": 461.323206,
+    "volume_24h_usd": 16589.8541,
+    "open_interest_base": 207.21,
+    "open_interest_usd": 95590.78151526001,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -426,7 +426,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -437,7 +437,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -448,7 +448,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -459,7 +459,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -470,7 +470,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -481,7 +481,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -492,7 +492,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -503,7 +503,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -514,7 +514,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -525,7 +525,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -536,7 +536,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -547,7 +547,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -558,7 +558,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -569,7 +569,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -580,7 +580,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -591,18 +591,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "ALGO-USD",
     "leverage_max": 5,
-    "price_usd": 0.1087275888,
-    "volume_24h_usd": 26696.8413,
+    "price_usd": 0.1058926927,
+    "volume_24h_usd": 2485.8609,
     "open_interest_base": 1545890.0,
-    "open_interest_usd": 168080.892250032,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 163698.454718003,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -613,7 +613,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -624,7 +624,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -635,7 +635,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -646,7 +646,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -657,7 +657,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -668,7 +668,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -679,7 +679,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -690,7 +690,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -701,7 +701,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -712,7 +712,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -723,7 +723,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -734,7 +734,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -745,7 +745,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -756,7 +756,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -767,7 +767,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -778,7 +778,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -789,7 +789,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -800,7 +800,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -811,7 +811,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -822,7 +822,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -833,7 +833,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -844,7 +844,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -855,7 +855,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -866,7 +866,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -877,7 +877,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -888,7 +888,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -899,7 +899,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -910,7 +910,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -921,7 +921,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -932,7 +932,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -943,7 +943,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -954,7 +954,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -965,7 +965,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -976,7 +976,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -987,7 +987,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -998,7 +998,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1009,7 +1009,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1020,7 +1020,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1031,18 +1031,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "XMR-USD",
     "leverage_max": 5,
-    "price_usd": 415.1647651,
+    "price_usd": 404.628321,
     "volume_24h_usd": 643.112,
     "open_interest_base": 26.89,
-    "open_interest_usd": 11163.780533539,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 10880.455551690002,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1053,7 +1053,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1064,7 +1064,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1075,7 +1075,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1086,7 +1086,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1097,7 +1097,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1108,7 +1108,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1119,7 +1119,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1130,7 +1130,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1141,7 +1141,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1152,7 +1152,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1163,7 +1163,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1174,7 +1174,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1185,7 +1185,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1196,7 +1196,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1207,7 +1207,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1218,7 +1218,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1229,7 +1229,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1240,7 +1240,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1251,7 +1251,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1262,7 +1262,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1273,7 +1273,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1284,7 +1284,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1295,7 +1295,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1306,7 +1306,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1317,7 +1317,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1328,7 +1328,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1339,7 +1339,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1350,7 +1350,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1361,7 +1361,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1372,7 +1372,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1383,7 +1383,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1394,7 +1394,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1405,7 +1405,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1416,7 +1416,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1427,7 +1427,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1438,7 +1438,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1449,7 +1449,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1460,7 +1460,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1471,18 +1471,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "PAXG-USD",
     "leverage_max": 5,
-    "price_usd": 3614.904783,
+    "price_usd": 3611.99,
     "volume_24h_usd": 0.0,
     "open_interest_base": 13.81,
-    "open_interest_usd": 49921.83505323,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 49881.5819,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1493,7 +1493,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1504,7 +1504,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1515,7 +1515,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1526,7 +1526,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1537,7 +1537,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1548,7 +1548,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1559,7 +1559,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1570,7 +1570,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1581,7 +1581,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1592,7 +1592,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1603,7 +1603,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1614,7 +1614,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1625,7 +1625,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1636,7 +1636,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1647,7 +1647,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1658,7 +1658,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1669,7 +1669,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1680,7 +1680,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1691,7 +1691,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1702,7 +1702,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1713,7 +1713,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1724,7 +1724,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1735,7 +1735,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1746,7 +1746,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1757,7 +1757,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1768,7 +1768,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1779,7 +1779,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1790,7 +1790,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1801,18 +1801,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "ZEC-USD",
     "leverage_max": 5,
-    "price_usd": 814.96,
-    "volume_24h_usd": 9344.283,
+    "price_usd": 793.51595526,
+    "volume_24h_usd": 9001.129,
     "open_interest_base": 151.6,
-    "open_interest_usd": 123547.936,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 120297.018817416,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1823,7 +1823,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1834,7 +1834,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1845,7 +1845,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1856,7 +1856,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1867,7 +1867,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1878,7 +1878,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1889,7 +1889,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1900,7 +1900,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1911,7 +1911,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1922,7 +1922,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1933,7 +1933,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1944,7 +1944,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1955,7 +1955,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1966,7 +1966,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1977,7 +1977,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1988,7 +1988,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -1999,7 +1999,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2010,7 +2010,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2021,7 +2021,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2032,7 +2032,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2043,7 +2043,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2054,7 +2054,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2065,7 +2065,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2076,7 +2076,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2087,7 +2087,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2098,7 +2098,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2109,7 +2109,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2120,7 +2120,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2131,7 +2131,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2142,7 +2142,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2153,7 +2153,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2164,7 +2164,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2175,7 +2175,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2186,7 +2186,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2197,7 +2197,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2208,7 +2208,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2219,7 +2219,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2230,7 +2230,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2241,7 +2241,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2252,7 +2252,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2263,7 +2263,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2274,7 +2274,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2285,7 +2285,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2296,7 +2296,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2307,7 +2307,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2318,7 +2318,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2329,7 +2329,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2340,7 +2340,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2351,7 +2351,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2362,7 +2362,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2373,7 +2373,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2384,7 +2384,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2395,7 +2395,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2406,7 +2406,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2417,7 +2417,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2428,7 +2428,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2439,18 +2439,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "HYPE-USD",
     "leverage_max": 5,
-    "price_usd": 69.95702578,
-    "volume_24h_usd": 9936.8097,
+    "price_usd": 68.71353824,
+    "volume_24h_usd": 9268.3524,
     "open_interest_base": 1557.9,
-    "open_interest_usd": 108986.050462662,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 107048.82122409601,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2461,7 +2461,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2472,7 +2472,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2483,7 +2483,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2494,7 +2494,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2505,7 +2505,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2516,7 +2516,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2527,7 +2527,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2538,7 +2538,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2549,7 +2549,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2560,7 +2560,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2571,7 +2571,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2582,7 +2582,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2593,7 +2593,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2604,7 +2604,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2615,7 +2615,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2626,7 +2626,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2637,7 +2637,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2648,7 +2648,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2659,7 +2659,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2670,7 +2670,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2681,7 +2681,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2692,7 +2692,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2703,7 +2703,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2714,7 +2714,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2725,7 +2725,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2736,7 +2736,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2747,7 +2747,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2758,7 +2758,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2769,7 +2769,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2780,7 +2780,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2791,7 +2791,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2802,7 +2802,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2813,7 +2813,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2824,7 +2824,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2835,7 +2835,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2846,7 +2846,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2857,7 +2857,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2868,7 +2868,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2879,7 +2879,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2890,7 +2890,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2901,7 +2901,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2912,7 +2912,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2923,7 +2923,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2934,7 +2934,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2945,7 +2945,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2956,7 +2956,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2967,7 +2967,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2978,7 +2978,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -2989,7 +2989,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3000,7 +3000,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3011,7 +3011,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3022,7 +3022,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3033,7 +3033,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3044,7 +3044,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3055,18 +3055,18 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
     "market_type": "CROSS",
     "symbol_raw": "ASTER-USD",
     "leverage_max": 5,
-    "price_usd": 0.40566066,
+    "price_usd": 0.397821524,
     "volume_24h_usd": 1796.64086,
     "open_interest_base": 32425.0,
-    "open_interest_usd": 13153.5469005,
-    "daily_snapshot": "2026-12-25"
+    "open_interest_usd": 12899.3629157,
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3077,7 +3077,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3088,7 +3088,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3099,7 +3099,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3110,7 +3110,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3121,7 +3121,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3132,7 +3132,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3143,7 +3143,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3154,7 +3154,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3165,7 +3165,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3176,7 +3176,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3187,7 +3187,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3198,7 +3198,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3209,7 +3209,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3220,7 +3220,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3231,7 +3231,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3242,7 +3242,7 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   },
   {
     "exchange": "dydx",
@@ -3253,6 +3253,6 @@
     "volume_24h_usd": 0.0,
     "open_interest_base": 0.0,
     "open_interest_usd": 0.0,
-    "daily_snapshot": "2026-12-25"
+    "daily_snapshot": "2026-12-26"
   }
 ]
